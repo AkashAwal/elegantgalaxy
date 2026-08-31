@@ -1362,4 +1362,179 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
   },
 
+  // ── 16 ── Interactive Smart Board buying guide ─────────────────────────────
+  {
+    slug:        "interactive-smart-board-buying-guide",
+    title:       "Interactive Smart Board Buying Guide: Screen Size, Touch Points, and RAM Explained",
+    excerpt:     "An interactive smart board looks like a giant tablet on a stand, but a classroom, a training room, and a boardroom each need a different size and spec. Here's what actually matters before you buy one.",
+    category:    "buying-guide",
+    readTime:    5,
+    publishedAt: "2026-08-25",
+    author:      { name: "Elegant Galaxy", role: "Team" },
+    tags:        ["interactive smart board", "smart board", "classroom technology", "buying guide"],
+    relatedSlugs: ["interactive-smart-board-vs-projector-whiteboard", "led-tv-buying-guide-features", "how-to-choose-tv-size"],
+    content: [
+      {
+        type: "text",
+        body: "An interactive smart board replaces the whiteboard, the projector, and often the classroom PC with one touch enabled display running its own operating system. The idea is simple, but the spec sheet is not, since the right screen size, touch technology, and memory depend heavily on the room it's going into. Here is what to actually check.",
+      },
+      {
+        type: "text",
+        heading: "Screen Size: Match It to the Room, Not the Budget",
+        body: "The biggest sizing mistake is treating a smart board like a TV, where bigger is simply better if you can afford it. A smart board also has to be reachable for touch input, which changes the calculation. A 55 to 65 inch board suits a standard classroom or meeting room where someone stands close enough to write on it directly. A 75 to 86 inch board suits a larger classroom, training hall, or auditorium where visibility from the back row matters more than close range touch reach.",
+      },
+      {
+        type: "table",
+        heading: "Elegant Galaxy Interactive Smart Board Range",
+        headers: ["Size", "Model", "Power Consumption", "Net Weight", "Best For"],
+        rows: [
+          ["55\"",  "EGIP-55",  "198W", "24kg", "Standard classroom, small meeting room"],
+          ["65\"",  "EGIP-65",  "248W", "36kg", "Larger classroom, training room"],
+          ["75\"",  "EGIP-75",  "330W", "54kg", "Coaching centre, boardroom"],
+          ["85\"",  "EGIP-85",  "400W", "66kg", "Large training hall, auditorium front"],
+          ["86\"",  "EGIP-86",  "400W", "66kg", "Same use case as 85\", alternate panel size"],
+          ["98\"",  "EGIP-98",  "598W", "82kg", "Large auditorium, corporate town hall"],
+          ["105\"", "EGIP-105", "515W", "87kg", "Ultra wide 21:9, dual content or video wall use"],
+          ["110\"", "EGIP-110", "785W", "96kg", "Largest venues, 120Hz for fast motion content"],
+        ],
+      },
+      {
+        type: "text",
+        heading: "Touch Points: Why 20 Point Multi Touch Matters",
+        body: "Every Elegant Galaxy smart board uses infrared touch technology with 20 point multi touch and a 5ms response time. In practical terms, that means up to 20 fingers or styluses can be registered on the screen at once, which is what allows two students or two presenters to write or annotate at the same time without the board losing track of either input. A lower point count feels fine in a demo but becomes a genuine limitation in a real classroom with group work.",
+      },
+      {
+        type: "list",
+        heading: "What to Check Before Buying",
+        items: [
+          "Touch point count. 20 point multi touch supports genuine group use with more than one presenter",
+          "Touch response time. Under 10ms feels instant, anything higher introduces a noticeable lag between the pen and the mark",
+          "Surface protection. Anti glare tempered glass resists scratches from daily marker and stylus use",
+          "RAM and storage. Enough to run the built in whiteboard app, a browser, and a video call app together without lag",
+          "Speaker wattage. Built in audio needs to fill the room without an external sound system for most classrooms",
+          "Refresh rate. Matters more for video heavy content than for static whiteboard use",
+        ],
+      },
+      {
+        type: "tip",
+        body: "If two or more people will regularly write on the board at once, a training room run jointly by two trainers for example, don't compromise on touch points to save on screen size. A smaller board with strong multi touch performs better in that scenario than a bigger board that struggles with simultaneous input.",
+      },
+      {
+        type: "text",
+        heading: "RAM and Storage: Enough for the OS, Not for Heavy Multitasking",
+        body: "Our smart boards run Android 11 with 4GB RAM, expandable to 8GB DDR4, and 32GB of storage, expandable to 128GB eMMC. That's comfortable for the built in whiteboard software, a browser, and a video conferencing app running together, which covers the vast majority of classroom and meeting room use. If the board will also run a heavier third party teaching platform or multiple apps simultaneously as a daily habit, the 8GB configuration is worth the upgrade over the base 4GB.",
+      },
+      {
+        type: "warning",
+        body: "Don't undersize RAM if the board will be used for video conferencing alongside a presentation app. Running a video call and an interactive whiteboard app together is the most memory intensive combination a smart board typically handles, and it's where a 4GB board can start to lag.",
+      },
+      {
+        type: "text",
+        heading: "The 105 Inch Ultra Wide Panel: A Different Use Case",
+        body: "The EGIP-105 breaks from the 16:9 aspect ratio the rest of the range uses, running a 21:9 ultra wide panel instead. That shape is not simply a bigger version of the same classroom use. It is built for showing two sources side by side, a video call and a presentation, or a document and a whiteboard, without switching between them. It suits a boardroom or a control room more than a standard classroom.",
+      },
+      {
+        type: "text",
+        heading: "Common Specs Across the Whole Range",
+        body: "Regardless of size, every board in the range shares the same panel type, an a-Si TFT-LCD panel rated at 450 cd/m² brightness with a 5000:1 contrast ratio and 1.07 billion colours, along with RJ45, dual band Wi-Fi, and Bluetooth 5.0 connectivity, and built in 2 × 15W speakers. Sizing decisions come down to the room, not a compromise in core display quality.",
+      },
+      {
+        type: "cta",
+        heading: "Compare Every Smart Board Size",
+        body: "See full specifications, dimensions, and pricing across the entire Elegant Galaxy Interactive Smart Board range, from 55 inches to 110 inches.",
+        href: "/products/led-tvs/smart-board",
+        label: "View Interactive Smart Boards",
+      },
+      {
+        type: "text",
+        heading: "Still Deciding Between a Smart Board and a Projector?",
+        body: "If you are weighing a smart board against a traditional projector and whiteboard setup, our comparison of interactive smart boards against projectors and whiteboards breaks down the cost, maintenance, and day to day usability differences.",
+      },
+    ],
+  },
+
+  // ── 17 ── Interactive Smart Board vs projector and whiteboard ─────────────
+  {
+    slug:        "interactive-smart-board-vs-projector-whiteboard",
+    title:       "Interactive Smart Board vs Projector and Whiteboard: What Schools and Offices Should Know",
+    excerpt:     "A projector and whiteboard combination has run classrooms and meeting rooms for decades. An interactive smart board replaces both, but is it actually worth the switch? Here's an honest comparison.",
+    category:    "comparison",
+    readTime:    5,
+    publishedAt: "2026-08-28",
+    author:      { name: "Elegant Galaxy", role: "Team" },
+    tags:        ["interactive smart board", "projector", "whiteboard", "classroom technology", "comparison"],
+    relatedSlugs: ["interactive-smart-board-buying-guide", "led-tv-buying-guide-features", "become-appliance-distributor-india"],
+    content: [
+      {
+        type: "text",
+        body: "Most schools and offices still run on a projector aimed at a wall or a whiteboard, and a separate whiteboard for writing. It's a familiar setup, and it works, but an interactive smart board is quietly replacing both in newer classrooms and meeting rooms. The question is whether that replacement is actually worth it for your room, not just whether the technology is newer.",
+      },
+      {
+        type: "text",
+        heading: "What Each Setup Actually Involves",
+        body: "A projector and whiteboard setup needs a projector, a screen or blank wall, a separate physical whiteboard for writing, markers, and usually a laptop connected by cable or wireless dongle. An interactive smart board combines the display, the writing surface, and a built in computer running Android into a single unit that only needs a power socket and, optionally, a Wi-Fi connection.",
+      },
+      {
+        type: "table",
+        heading: "Side by Side Comparison",
+        headers: ["Factor", "Projector + Whiteboard", "Interactive Smart Board"],
+        rows: [
+          ["Setup", "Multiple devices, cables, mounting", "Single unit, wall mounted or on a stand"],
+          ["Image quality in daylight", "Washes out without curtains or blinds", "Bright display, unaffected by ambient light"],
+          ["Writing surface", "Separate physical whiteboard or dry erase wall", "Touch screen doubles as the writing surface"],
+          ["Saving what's written", "Manual, photograph the board", "Built in save, export, and share"],
+          ["Bulb or lamp replacement", "Recurring cost every 1 to 2 years", "None, no projector lamp"],
+          ["Multi user writing", "One marker at a time", "Up to 20 point multi touch"],
+          ["Video calls and apps", "Needs a separate laptop and camera", "Built in Android OS runs apps directly"],
+          ["Upfront cost", "Lower per component", "Higher as a single unit"],
+        ],
+      },
+      {
+        type: "text",
+        heading: "Where a Projector and Whiteboard Still Make Sense",
+        body: "For an occasionally used room, or a space with a very tight budget, a projector and whiteboard combination remains the cheaper entry point. It also works in rooms too large for even our biggest 110 inch smart board to be clearly visible from the back, where a projected image against a large screen still has an edge. And if the room already has a working projector and just needs occasional use, replacing it purely for the upgrade rarely pays back quickly.",
+      },
+      {
+        type: "text",
+        heading: "Where a Smart Board Clearly Wins",
+        body: "Daylight is the biggest practical difference. A projected image needs a dimmed room to stay legible, which means blinds, curtains, or scheduling around window glare. A smart board's display stays clear regardless of ambient light, which matters enormously in classrooms with large windows or offices that can't easily be darkened. The other daily win is not having to reconnect a laptop and dongle every time a class or meeting starts. The board itself runs the software.",
+      },
+      {
+        type: "list",
+        heading: "Running Cost Differences That Add Up Over Time",
+        items: [
+          "Projector bulbs typically need replacement every 1 to 2 years of regular use, at real cost each time",
+          "A whiteboard needs markers and cleaner replenished constantly, and ghosting builds up over years of use",
+          "A smart board has no bulb, no markers, and no ghosting. The touch surface is the only wear part",
+          "Saving a whiteboard's content usually means someone photographs it before erasing. A smart board saves and exports it in a couple of taps",
+        ],
+      },
+      {
+        type: "tip",
+        body: "If your current setup is a projector plus whiteboard that gets heavy daily use, calculate the annual cost of bulb replacements and marker supplies before deciding purely on the smart board's higher upfront price. For a room used every day, the gap narrows faster than most people expect.",
+      },
+      {
+        type: "warning",
+        body: "Don't buy a smart board sized for a small meeting room and expect it to work in a large hall. Beyond roughly 12 to 15 metres of viewing distance, even our largest 110 inch board becomes hard to read from the back, and a projector against a large screen remains the more practical choice.",
+      },
+      {
+        type: "quote",
+        body: "The schools and offices that switch to a smart board almost never go back, not because the picture is better, but because nobody has to fight with a dongle or dig out a spare marker five minutes before a class starts.",
+        attribution: "Sanjeev Awal, Owner and Founder, Elegant Galaxy",
+      },
+      {
+        type: "text",
+        heading: "Our Recommendation",
+        body: "For a classroom, training room, or boardroom used daily, an interactive smart board pays for itself in convenience within the first term, even before counting the bulb and marker savings. For a large hall or a rarely used space, a projector and whiteboard combination remains a reasonable, lower cost choice. Our interactive smart board buying guide covers how to pick the right size and specification once you've decided to make the switch.",
+      },
+      {
+        type: "cta",
+        heading: "See the Full Interactive Smart Board Range",
+        body: "Compare screen sizes from 55 to 110 inches, touch specifications, and pricing across the entire Elegant Galaxy Interactive Smart Board lineup.",
+        href: "/products/led-tvs/smart-board",
+        label: "View Interactive Smart Boards",
+      },
+    ],
+  },
+
 ];
