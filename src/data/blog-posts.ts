@@ -226,7 +226,7 @@ export const BLOG_POSTS: BlogPost[] = [
     publishedAt: "2025-02-10",
     author:      { name: "Elegant Galaxy", role: "Team" },
     tags:        ["infrared cooktop", "gas burner", "kitchen", "comparison", "cooking"],
-    relatedSlugs: ["infrared-cooktop-buying-guide", "lower-electricity-bill-appliances", "how-to-choose-tv-size"],
+    relatedSlugs: ["infrared-cooktop-vs-induction-cooktop", "infrared-cooktop-buying-guide", "lower-electricity-bill-appliances", "how-to-choose-tv-size"],
     content: [
       {
         type: "text",
@@ -722,7 +722,7 @@ export const BLOG_POSTS: BlogPost[] = [
     publishedAt: "2025-07-10",
     author:      { name: "Elegant Galaxy", role: "Team" },
     tags:        ["infrared cooktop", "induction alternative", "kitchen appliances", "buying guide"],
-    relatedSlugs: ["infrared-vs-gas-cooktop", "extend-infrared-cooktop-lifespan", "lower-electricity-bill-appliances"],
+    relatedSlugs: ["infrared-cooktop-vs-induction-cooktop", "infrared-vs-gas-cooktop", "extend-infrared-cooktop-lifespan", "lower-electricity-bill-appliances"],
     content: [
       {
         type: "text",
@@ -864,7 +864,7 @@ export const BLOG_POSTS: BlogPost[] = [
     publishedAt: "2025-06-05",
     author:      { name: "Elegant Galaxy", role: "Team" },
     tags:        ["washing machine", "semi-automatic", "fully-automatic", "comparison", "buying guide"],
-    relatedSlugs: ["semi-automatic-washing-machine-features-explained", "washing-machine-care-tips", "lower-electricity-bill-appliances"],
+    relatedSlugs: ["what-size-semi-automatic-washing-machine", "semi-automatic-washing-machine-features-explained", "washing-machine-care-tips", "lower-electricity-bill-appliances"],
     content: [
       {
         type: "text",
@@ -1201,7 +1201,7 @@ export const BLOG_POSTS: BlogPost[] = [
     publishedAt: "2026-08-14",
     author:      { name: "Elegant Galaxy", role: "Team" },
     tags:        ["washing machine", "semi-automatic", "features", "buying guide"],
-    relatedSlugs: ["semi-automatic-vs-fully-automatic-washing-machine", "washing-machine-care-tips", "front-load-vs-top-load-washing-machine"],
+    relatedSlugs: ["what-size-semi-automatic-washing-machine", "semi-automatic-vs-fully-automatic-washing-machine", "washing-machine-care-tips", "front-load-vs-top-load-washing-machine"],
     content: [
       {
         type: "text",
@@ -1533,6 +1533,211 @@ export const BLOG_POSTS: BlogPost[] = [
         body: "Compare screen sizes from 55 to 110 inches, touch specifications, and pricing across the entire Elegant Galaxy Interactive Smart Board lineup.",
         href: "/products/led-tvs/smart-board",
         label: "View Interactive Smart Boards",
+      },
+    ],
+  },
+
+  // ── 18 ── What size semi-automatic washing machine do you need ──────────────
+  {
+    slug:        "what-size-semi-automatic-washing-machine",
+    title:       "What Size Semi Automatic Washing Machine Do You Actually Need?",
+    excerpt:     "Buy too small and you run extra loads every week. Buy too big and you pay for space you never fill. Here is how to match washer capacity to your household.",
+    category:    "buying-guide",
+    readTime:    5,
+    publishedAt: "2026-09-01",
+    author:      { name: "Elegant Galaxy", role: "Team" },
+    tags:        ["washing machine", "semi automatic", "capacity", "buying guide"],
+    relatedSlugs: ["semi-automatic-washing-machine-features-explained", "semi-automatic-vs-fully-automatic-washing-machine", "washing-machine-care-tips"],
+    content: [
+      {
+        type: "text",
+        body: "Capacity is the first number on a washing machine label and the one buyers most often get wrong. It is measured in kilograms of dry laundry the wash tub can hold in a single load, not the weight of the machine itself. Pick a size below what your household actually generates and you end up splitting wash day into two or three loads. Pick one well above it and you have paid more, given up floor space, and gained nothing. Our semi automatic range runs from 7kg up to 12kg, and this guide walks through how to land on the right one.",
+      },
+      {
+        type: "text",
+        heading: "Start With Household Size, Then Adjust",
+        body: "The fastest way to a rough answer is headcount. A single person or a couple rarely needs more than 7kg. A family of four is comfortable at 9kg or 10kg. A larger or joint family, or any home that washes bedsheets, curtains, and towels in bulk on the weekend, is better served by 11kg or 12kg. Headcount gets you close, but two homes of the same size can have very different laundry habits, so treat it as a starting point rather than the final call.",
+      },
+      {
+        type: "table",
+        heading: "Semi Automatic Capacity Guide by Household",
+        headers: ["Capacity", "Model", "Motor", "Filter", "Best For"],
+        rows: [
+          ["7kg",  "EGWM-7.0",  "135W", "Lint Filter",         "1 to 2 people, a single person or a couple"],
+          ["8kg",  "EGWM-8.0",  "135W", "Lint Filter",         "2 to 3 people, a small family with light loads"],
+          ["9kg",  "EGWM-9.0",  "180W", "Double Magic Filter", "3 to 4 people, regular family washing"],
+          ["10kg", "EGWM-10.0", "180W", "Double Magic Filter", "4 to 5 people, or a family that washes every other day"],
+          ["11kg", "EGWM-11.0", "200W", "Double Magic Filter", "5 to 6 people, frequent heavy loads"],
+          ["12kg", "EGWM-12.0", "200W", "Double Magic Filter", "Large or joint families, bulk weekend washing"],
+        ],
+      },
+      {
+        type: "text",
+        heading: "How Often You Wash Changes the Answer",
+        body: "A family of four that runs the machine daily can sit comfortably at 9kg, because no single load ever gets very large. The same family washing only twice a week piles up far more laundry per session and is better off at 11kg. Before fixing on a capacity, think about how many wash days you actually want per week and size up if the honest answer is one or two.",
+      },
+      {
+        type: "list",
+        heading: "Things That Push You Toward a Larger Capacity",
+        items: [
+          "You wash heavy items like double bedsheets, blankets, and curtains at home rather than sending them out",
+          "Your household includes young children, which roughly doubles the laundry a similar sized adult home produces",
+          "You prefer to wash once or twice a week rather than in small daily loads",
+          "Someone in the home works a job that produces heavily soiled clothes daily",
+        ],
+      },
+      {
+        type: "list",
+        heading: "Things That Keep You in the Smaller Range",
+        items: [
+          "One or two people in the home with a steady, predictable laundry volume",
+          "You wash frequently and never let clothes pile up for the week",
+          "Floor space is tight, and a smaller footprint matters more than headroom on load size",
+          "You rarely wash bulky household linen at home",
+        ],
+      },
+      {
+        type: "tip",
+        body: "A semi automatic wash tub works best filled to about three quarters, never packed to the top. If your typical load already fills a 9kg tub to the brim, you have effectively outgrown it and should be looking at 11kg or 12kg. Our guide on [habits that double your washing machine's lifespan](/blog/washing-machine-care-tips) explains why overloading is the single fastest way to wear out the motor and drum.",
+      },
+      {
+        type: "text",
+        heading: "Does a Bigger Capacity Cost More to Run?",
+        body: "Only slightly, and only when the tub is actually full. Motor wattage steps up with capacity across our range, 135W on the 7kg and 8kg, 180W on the 9kg and 10kg, and 200W on the 11kg and 12kg, but a semi automatic machine draws power for a much shorter cycle than a fully automatic one, and you control the water it uses. The bigger cost of oversizing is the purchase price, not the electricity bill. If running cost is your main concern, our guide on [cutting your appliance electricity bill](/blog/lower-electricity-bill-appliances) covers where the real savings are.",
+      },
+      {
+        type: "text",
+        heading: "The Rest of the Machine Stays the Same",
+        body: "Capacity is the main thing that changes across the range, but not the only thing. Every model shares the Heavy Wash Pulsator, the Diamond Steel Drum, the ABS body, two wash programs, and the end of cycle buzzer. The filter is the other step change, a Lint Filter on the 7kg and 8kg, and a Double Magic Filter from 9kg upward for the finer lint that larger loads shed. Our breakdown of [every feature on the semi automatic range](/blog/semi-automatic-washing-machine-features-explained) explains what each of those parts does.",
+      },
+      {
+        type: "warning",
+        body: "Do not size down purely to save on the purchase price if your household clearly generates large loads. Running an undersized machine at full capacity every wash strains the pulsator and bearings, and you lose in repair costs and a shorter lifespan what you saved at the counter.",
+      },
+      {
+        type: "quote",
+        body: "Most people who come back unhappy about capacity bought one size too small to save a little money, then found themselves running the machine twice as often. Almost nobody regrets going one size up.",
+        attribution: "Ansh Awal, Operations Manager, Elegant Galaxy",
+      },
+      {
+        type: "text",
+        heading: "Still Choosing Between Semi and Fully Automatic?",
+        body: "If you have not settled on a semi automatic machine yet, our [semi automatic vs fully automatic comparison](/blog/semi-automatic-vs-fully-automatic-washing-machine) weighs price, water use, and running cost side by side, and our [front load vs top load guide](/blog/front-load-vs-top-load-washing-machine) covers the fully automatic side of that choice.",
+      },
+      {
+        type: "cta",
+        heading: "Compare All Six Capacities",
+        body: "See full specifications, lid designs, and pricing across the entire Elegant Galaxy semi automatic washing machine range, from 7kg to 12kg.",
+        href: "/products/washing-machines",
+        label: "View Washing Machines",
+      },
+      {
+        type: "text",
+        heading: "Need a Second Opinion?",
+        body: "Tell us your household size and how often you wash, and we will point you to the right capacity. [Get in touch](/contact) and our team will help you decide.",
+      },
+    ],
+  },
+
+  // ── 19 ── Infrared cooktop vs induction cooktop ────────────────────────────
+  {
+    slug:        "infrared-cooktop-vs-induction-cooktop",
+    title:       "Infrared Cooktop vs Induction Cooktop: Which One Fits Your Kitchen?",
+    excerpt:     "Both sit flush on the counter and run on electricity, but they heat food in completely different ways, and the cookware in your kitchen usually decides which one is right.",
+    category:    "comparison",
+    readTime:    5,
+    publishedAt: "2026-09-03",
+    author:      { name: "Elegant Galaxy", role: "Team" },
+    tags:        ["infrared cooktop", "induction cooktop", "kitchen appliances", "comparison"],
+    relatedSlugs: ["infrared-vs-gas-cooktop", "infrared-cooktop-buying-guide", "extend-infrared-cooktop-lifespan"],
+    content: [
+      {
+        type: "text",
+        body: "An infrared cooktop and an induction cooktop look almost identical on the shelf. Both are flat ceramic glass panels with touch controls that plug into a wall socket. The difference is in how the heat is made, and that one difference decides what cookware you can use, how efficient the cooktop is, and how hot the surface gets. Here is an honest comparison to help you pick.",
+      },
+      {
+        type: "text",
+        heading: "How Each One Heats",
+        body: "An induction cooktop creates a magnetic field that induces a current directly inside the base of the pan, so the pan itself becomes the heat source while the glass stays relatively cool. An infrared cooktop works more like a very fast electric hotplate. A heating element under the glass glows red, the glass gets hot, and that heat passes into whatever is sitting on it. Our EG Infrared Cooktop, model EGIR-1000S, uses a 2400W element under a ceramic glass surface with a touch panel and a timer up to 180 minutes.",
+      },
+      {
+        type: "text",
+        heading: "Cookware Is Usually the Deciding Factor",
+        body: "Induction only works with cookware that a magnet sticks to, which means steel and cast iron with a flat base. Aluminium, copper, glass, ceramic, and clay pots will not heat on induction at all. An infrared cooktop has no such restriction. Any flat bottomed vessel works, whatever it is made of. If your kitchen has a mix of aluminium kadais, a steel tawa, and the occasional glass or clay pot, an infrared cooktop uses all of them. If everything you own is already flat based steel, induction becomes a real option.",
+      },
+      {
+        type: "table",
+        heading: "Infrared vs Induction at a Glance",
+        headers: ["Factor", "Infrared Cooktop", "Induction Cooktop"],
+        rows: [
+          ["Cookware accepted", "Any flat bottomed vessel: steel, aluminium, copper, glass, ceramic", "Only magnetic metal: steel or cast iron with a flat base"],
+          ["How heat is made", "Element heats the glass, glass heats the pan", "Magnetic field heats the pan directly"],
+          ["Energy efficiency", "Around 60 to 70 percent", "Around 85 to 90 percent"],
+          ["Surface after cooking", "Very hot, stays hot for several minutes", "Only the pan area is warm, cools quickly"],
+          ["Slightly warped cookware", "Still usable, tolerates minor unevenness", "Poor contact, heats unevenly or cuts out"],
+          ["Direct flame tasks like roasting papad", "Not possible, but a hot surface helps", "Not possible, pan contact only"],
+          ["Best suited to", "Mixed cookware kitchens, simpler needs", "All steel kitchens chasing lowest running cost"],
+        ],
+      },
+      {
+        type: "text",
+        heading: "Running Cost and Efficiency",
+        body: "Induction is the more efficient of the two because it puts energy straight into the pan with very little lost to the air. An infrared cooktop loses some heat warming the glass and the space around the vessel, so it draws a little more power for the same cooking. Over a year of daily use the gap is real but modest for most households. If you want to see where appliance electricity actually goes, our guide on [lowering your appliance electricity bill](/blog/lower-electricity-bill-appliances) has the full picture.",
+      },
+      {
+        type: "list",
+        heading: "Where an Infrared Cooktop Is the Better Choice",
+        items: [
+          "You want to keep using aluminium, copper, glass, or clay cookware you already own",
+          "Your existing pots are not all perfectly flat, and buying a full new set is not worth it",
+          "You value a simpler appliance with fewer compatibility rules to remember",
+          "You occasionally want a very hot surface for tasks induction cannot do",
+        ],
+      },
+      {
+        type: "list",
+        heading: "Where an Induction Cooktop Pulls Ahead",
+        items: [
+          "Every pot and pan you own already has a flat magnetic base",
+          "Lowest possible running cost is your top priority",
+          "You want the surrounding glass to stay cool with children in the kitchen",
+          "You cook mostly on the boil and simmer settings where induction is very precise",
+        ],
+      },
+      {
+        type: "tip",
+        body: "Before choosing induction, walk through your kitchen with a fridge magnet and touch it to the base of every pot and pan. Anything the magnet does not grip will not work on induction. If that is more than one or two pieces, an infrared cooktop will save you a cookware bill. Our [infrared cooktop buying guide](/blog/infrared-cooktop-buying-guide) covers what else to check once you have decided.",
+      },
+      {
+        type: "warning",
+        body: "The infrared cooktop surface stays hot for several minutes after you switch it off, hotter and for longer than an induction top. Keep the residual heat indicator in view and keep children away from the glass until it has fully cooled.",
+      },
+      {
+        type: "text",
+        heading: "What About Gas?",
+        body: "If you are also weighing either electric option against your existing LPG stove, that is a separate comparison worth reading. Our guide on [infrared cooktop vs gas cooktop](/blog/infrared-vs-gas-cooktop) covers running cost, safety, and the cooking tasks where a flame still has an edge.",
+      },
+      {
+        type: "quote",
+        body: "People ask which is better as if there is one answer. The better question is what is in your kitchen cupboard right now. That decides it more often than efficiency numbers do.",
+        attribution: "Sanjeev Awal, Owner and Founder, Elegant Galaxy",
+      },
+      {
+        type: "text",
+        heading: "Our Recommendation",
+        body: "For most Indian kitchens with a mix of cookware built up over years, an infrared cooktop is the more practical electric option, because it works with everything and asks nothing new of you. If your kitchen is already all flat based steel and you cook mainly by boiling and simmering, induction will run a little cheaper. Whichever you choose, a few care habits keep the glass performing for years. Our guide on [extending an infrared cooktop's lifespan](/blog/extend-infrared-cooktop-lifespan) covers them.",
+      },
+      {
+        type: "cta",
+        heading: "See the Elegant Galaxy Infrared Cooktop",
+        body: "Check the 2400W element, ceramic glass surface, safety cut offs, timer, and pricing on the EGIR-1000S infrared cooktop.",
+        href: "/products/infrared-cooktops",
+        label: "View Infrared Cooktops",
+      },
+      {
+        type: "text",
+        heading: "Still Not Sure?",
+        body: "Tell us what cookware you use most and how you cook, and we will tell you which cooktop suits your kitchen. [Get in touch](/contact) and our team will help.",
       },
     ],
   },
