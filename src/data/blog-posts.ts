@@ -1742,4 +1742,103 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
   },
 
+  // ── 22 ── The full Elegant Galaxy product range ───────────────────────────────
+  {
+    slug:        "elegant-galaxy-product-range-guide",
+    title:       "The Elegant Galaxy Product Range: One Brand for the Whole Home",
+    excerpt:     "Air coolers, washing machines, LED TVs, infrared cooktops, and interactive smart boards, all from one maker. Here is how the range fits together and where to start for each room.",
+    category:    "buying-guide",
+    readTime:    6,
+    publishedAt: "2026-09-08",
+    author:      { name: "Elegant Galaxy", role: "Team" },
+    tags:        ["product range", "air cooler", "washing machine", "LED TV", "infrared cooktop", "buying guide"],
+    relatedSlugs: ["lower-electricity-bill-appliances", "commercial-vs-domestic-air-cooler", "front-load-vs-top-load-washing-machine", "how-to-choose-tv-size"],
+    content: [
+      {
+        type: "text",
+        body: "Elegant Galaxy builds appliances across the categories a home actually uses every day: cooling, laundry, entertainment, and cooking, plus interactive smart boards for classrooms and offices. Instead of hunting across five brands with five service numbers, you can fit out a full home from one maker. This guide walks through the [complete product range](/products) and points you to the right starting place for each room.",
+      },
+      {
+        type: "text",
+        heading: "Why One Brand for the Whole Home Helps",
+        body: "Buying across a single range keeps things simple after the sale. There is one [warranty and support](/support/warranty) process to remember, one [distributor and dealer network](/distributors) behind every product, and a consistent approach to build quality and spare parts. If a part is needed two years later, it is a familiar catalogue rather than a discontinued model from a brand that has moved on.",
+      },
+      {
+        type: "text",
+        heading: "Air Coolers for the Dry Summer Months",
+        body: "The [air cooler range](/products/air-coolers) splits into two families. Commercial air coolers with larger tanks and stronger motors are built for shops, workshops, and halls that run 10 to 14 hours a day. Domestic air coolers are compact and quieter, tuned for a bedroom or living room overnight. Picking the wrong family is the most common air cooler mistake, so start with our guide on [commercial versus domestic air coolers](/blog/commercial-vs-domestic-air-cooler), then read the [five things nobody tells you before you buy an air cooler](/blog/air-cooler-buying-tips) for tank size and humidity advice.",
+      },
+      {
+        type: "text",
+        heading: "Washing Machines for Every Water Situation",
+        body: "The [washing machine range](/products/washing-machines) covers semi automatic and fully automatic designs, in both top load and front load formats. Your water supply usually decides the shape: irregular supply and low pressure favour a semi automatic or top load machine, while steady pressure opens up front load. Read [semi automatic versus fully automatic](/blog/semi-automatic-vs-fully-automatic-washing-machine) and [front load versus top load](/blog/front-load-vs-top-load-washing-machine) to narrow it down, then keep the machine running for a decade with our [seven washing machine care habits](/blog/washing-machine-care-tips).",
+      },
+      {
+        type: "text",
+        heading: "LED TVs and the Living Room",
+        body: "The [LED TV range](/products/led-tvs) pairs 4K and Full HD panels with a smart platform, Dolby Audio passthrough, and a voice enabled remote. The single biggest factor in how much you enjoy a TV is getting the size right, so begin with [how to choose the right TV size](/blog/how-to-choose-tv-size), then use the [LED TV buying guide](/blog/led-tv-buying-guide-features) to work out which features are worth paying for. Lost or damaged remote? We supply [replacement TV remotes](/products/led-tvs/remotes) for every model.",
+      },
+      {
+        type: "text",
+        heading: "Infrared Cooktops for a Cleaner Kitchen",
+        body: "An [infrared cooktop](/products/infrared-cooktops) works with any flat bottomed vessel, whatever the metal, which makes it an easy electric upgrade for a kitchen full of mixed cookware. If you are weighing it against your gas stove, read [infrared cooktop versus gas burner](/blog/infrared-vs-gas-cooktop). If you are choosing between the two flat glass options, [infrared cooktop versus induction cooktop](/blog/infrared-cooktop-vs-induction-cooktop) covers which one your cookware suits.",
+      },
+      {
+        type: "text",
+        heading: "Interactive Smart Boards for Classrooms and Offices",
+        body: "Beyond the home, the interactive smart board brings a large touch screen, built in whiteboard, and screen sharing to schools, coaching centres, and meeting rooms. Our [interactive smart board buying guide](/blog/interactive-smart-board-buying-guide) explains screen size, touch technology, and what to check before mounting one, and [how a smart board compares to a projector and whiteboard](/blog/interactive-smart-board-vs-projector-whiteboard) covers whether the upgrade is worth it.",
+      },
+      {
+        type: "list",
+        heading: "How the Range Fits Together",
+        items: [
+          "Living room: an LED TV sized to your seating distance, with an air cooler for the dry months",
+          "Bedroom: a compact domestic air cooler and a smaller Full HD TV",
+          "Kitchen: an infrared cooktop as the primary hob, with your gas cylinder kept as backup",
+          "Utility area: a washing machine matched to your household size and water pressure",
+          "Shop, workshop, or hall: a commercial air cooler sized above the floor area",
+          "Classroom or office: an interactive smart board with the right mounting for the room",
+        ],
+      },
+      {
+        type: "table",
+        heading: "The Elegant Galaxy Range at a Glance",
+        headers: ["Category", "Best For", "Where to Start"],
+        rows: [
+          ["Air coolers",             "Dry pre monsoon heat, roughly April to June", "Room size, tank capacity, commercial or domestic"],
+          ["Washing machines",        "Year round laundry",                          "Your water pressure and supply pattern"],
+          ["LED TVs",                 "Year round entertainment",                    "Viewing distance and room size"],
+          ["Infrared cooktops",       "Year round cooking",                          "The cookware you already own"],
+          ["Interactive smart boards","Schools, coaching centres, offices",           "Room size and wall mounting"],
+        ],
+      },
+      {
+        type: "tip",
+        body: "Buy seasonal products in the off season. Air coolers are cheaper and easier to get serviced in winter, and TVs see their best pricing outside the festival rush. Planning ahead also gives you time to compare running costs, which our guide on [cutting your electricity bill](/blog/lower-electricity-bill-appliances) breaks down appliance by appliance.",
+      },
+      {
+        type: "text",
+        heading: "Running Costs Across the Range",
+        body: "Every appliance in the range is designed to work fully offline, so smart features are an addition rather than a requirement. What matters more for your monthly bill is how each product is used: wash temperature on the washing machine, brightness on the TV, wattage setting on the cooktop, and fan speed on the cooler. The [electricity bill guide](/blog/lower-electricity-bill-appliances) covers all four, and [what is actually worth it in smart appliances](/blog/smart-home-appliances-2025) explains which connected features earn their place.",
+      },
+      {
+        type: "cta",
+        heading: "Explore the Full Product Range",
+        body: "See every air cooler, washing machine, LED TV, and infrared cooktop with full specifications, capacities, and pricing in one place.",
+        href: "/products",
+        label: "View All Products",
+      },
+      {
+        type: "text",
+        heading: "Buying in Bulk or Reselling",
+        body: "If you run a retail shop or want to supply appliances across a territory, Elegant Galaxy appoints [distributors and dealers](/distributors) across all four home categories. A single partner can cover air coolers in summer, washing machines and TVs year round, and cooktops through the year, which smooths out cash flow. Our guide on [how to become an appliance distributor in India](/blog/become-appliance-distributor-india) walks through what it takes.",
+      },
+      {
+        type: "text",
+        heading: "Not Sure Where to Start?",
+        body: "Tell us the room, the space, and roughly how you plan to use the appliance, and our team will point you to the right model. [Get in touch](/contact) and we will help you choose.",
+      },
+    ],
+  },
+
 ];
