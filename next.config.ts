@@ -29,6 +29,9 @@ const nextConfig: NextConfig = {
   // Stop leaking "X-Powered-By: Next.js" on every response.
   poweredByHeader: false,
   images: {
+    // Vercel's free plan allows 5,000 image transformations a month for the whole account, and every width/format of every
+    // next/image counts. Serving images as they are uses none, so this keeps the quota from filling up.
+    unoptimized: true,
     // The washing-machine product photos are raw .svg exports (masked
     // raster layers) — next/image blocks SVG optimization by default.
     dangerouslyAllowSVG: true,
