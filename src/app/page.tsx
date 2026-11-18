@@ -8,7 +8,7 @@ import ProductShelves from "@/components/ProductShelves";
 import AboutSection from "@/components/AboutSection";
 import DistributorSection from "@/components/DistributorSection";
 import FAQSection from "@/components/FAQSection";
-import TVShowcase from "@/components/TVShowcase";
+import HeroBanner from "@/components/HeroBanner";
 
 export const metadata: Metadata = {
   alternates: {
@@ -81,8 +81,8 @@ export default function Home() {
         dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
       />
 
-      {/* ── TV Showcase hero ─────────────────────────────────────────── */}
-      <TVShowcase />
+      {/* ── Hero banner ──────────────────────────────────────────────── */}
+      <HeroBanner />
 
       {/* ── Store intro ───────────────────────────────────────────────── */}
       <section className="mx-auto max-w-[1440px] px-8 pt-12 pb-8">
