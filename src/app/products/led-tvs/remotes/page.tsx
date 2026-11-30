@@ -1,9 +1,10 @@
 import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
-import { ChevronRight, Info } from "lucide-react";
+import { ChevronRight } from "lucide-react";
 import { MODELS, PHONE, PHONE_DISPLAY } from "@/data/led-tvs";
 import EnquireButton from "@/components/EnquireButton";
+import OrderTermsNotice from "@/components/OrderTermsNotice";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/products/led-tvs/remotes" },
@@ -34,6 +35,11 @@ export default function LedTvsRemotesPage() {
   return (
     <main id="main-content" style={{ background: "#f5f5f7", minHeight: "100vh" }}>
 
+      {/* Order terms, kept at the top of the page */}
+      <div className="mx-auto max-w-[1440px] px-8" style={{ paddingTop: 20 }}>
+        <OrderTermsNotice />
+      </div>
+
       {/* Breadcrumb */}
       <div className="mx-auto max-w-[1440px] px-8" style={{ paddingTop: 20, paddingBottom: 8 }}>
         <div style={{ display: "flex", alignItems: "center", gap: 6, fontSize: 13, color: "#6e6e73" }}>
@@ -58,23 +64,6 @@ export default function LedTvsRemotesPage() {
             Every Elegant Galaxy LED TV and Interactive Smart Board platform we sell pairs with a
             remote built to match - sleek, responsive, and made to last.
           </p>
-
-          <div style={{
-            display:      "flex",
-            alignItems:   "flex-start",
-            gap:          10,
-            marginTop:    24,
-            maxWidth:     560,
-            padding:      "12px 16px",
-            borderRadius: 12,
-            background:   "#fff8e6",
-            border:       "1px solid #f5deab",
-          }}>
-            <Info size={16} color="#9a6b00" style={{ flexShrink: 0, marginTop: 2 }} />
-            <p style={{ fontSize: 13.5, color: "#7a5900", lineHeight: 1.55, margin: 0 }}>
-              Remote orders are prepaid. Shipping charges are payable by the customer.
-            </p>
-          </div>
         </div>
       </section>
 

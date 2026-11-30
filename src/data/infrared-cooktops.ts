@@ -8,7 +8,7 @@ export const COMMON_SPECS = {
   controls:     "Touch Panel",
   timerMinutes: 180,
   bodyMaterial: "Tempered Glass + ABS",
-  warranty:     "2 Years",
+  warranty:     "1-Year Replacement",
   dimensions:   "355 × 295 × 60 mm",
 };
 

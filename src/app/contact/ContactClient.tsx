@@ -1,6 +1,7 @@
 "use client";
 
 import { useSearchParams } from "next/navigation";
+import { ORDER_ANSWER, WARRANTY_ANSWER } from "@/data/policies";
 import { useState, useCallback } from "react";
 import Link from "next/link";
 import { Plus, Minus } from "lucide-react";
@@ -14,7 +15,7 @@ const FAQS = [
   },
   {
     q: "What warranty do Elegant Galaxy products carry?",
-    a: "All products come with a comprehensive 2-year manufacturer warranty covering manufacturing defects and component failures.",
+    a: WARRANTY_ANSWER,
   },
   {
     q: "Do you offer no-cost EMI?",
@@ -25,8 +26,8 @@ const FAQS = [
     a: "Free expert installation is included with all large appliances including LED TVs and Washing Machines.",
   },
   {
-    q: "What is your return policy?",
-    a: "We offer a 30-day hassle-free return policy on all products. Contact us and we'll arrange pickup and a full refund.",
+    q: "What are your payment and shipping terms?",
+    a: ORDER_ANSWER,
   },
 ];
 

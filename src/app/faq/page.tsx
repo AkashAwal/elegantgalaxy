@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ORDER_ANSWER, WARRANTY_ANSWER } from "@/data/policies";
 import FaqClient from "./FaqClient";
 
 export const metadata: Metadata = {
@@ -31,13 +32,13 @@ const JSON_LD = {
     },
     {
       "@type": "Question",
-      name:    "What is your return policy?",
-      acceptedAnswer: { "@type": "Answer", text: "We offer a 30-day hassle-free return policy on all products. Contact our customer support team and we'll arrange a pickup and full refund." },
+      name:    "What are your payment and shipping terms?",
+      acceptedAnswer: { "@type": "Answer", text: ORDER_ANSWER },
     },
     {
       "@type": "Question",
       name:    "What warranty do Elegant Galaxy products come with?",
-      acceptedAnswer: { "@type": "Answer", text: "All Elegant Galaxy products carry a comprehensive 2-year manufacturer warranty covering manufacturing defects and component failures." },
+      acceptedAnswer: { "@type": "Answer", text: WARRANTY_ANSWER },
     },
     {
       "@type": "Question",

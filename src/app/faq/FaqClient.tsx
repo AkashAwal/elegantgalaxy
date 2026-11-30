@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { ORDER_ANSWER, WARRANTY_ANSWER } from "@/data/policies";
 import { useState } from "react";
 import { Plus, Minus } from "lucide-react";
 
@@ -32,12 +33,12 @@ const CATEGORIES = [
         a: "Yes. Split your purchase into 3, 6, 9, or 12 monthly instalments across all major banks and credit cards at zero extra cost.",
       },
       {
-        q: "How long does delivery take?",
-        a: "Most metro cities receive delivery within 2–4 business days. Other locations typically take 5–7 business days. All orders are fully tracked from dispatch to doorstep.",
+        q: "What are your payment and shipping terms?",
+        a: ORDER_ANSWER,
       },
       {
-        q: "What is your return policy?",
-        a: "We offer a 30-day hassle-free return policy on all products. Contact our customer support team and we'll arrange a pickup and full refund.",
+        q: "How long does delivery take?",
+        a: "Most metro cities receive delivery within 2–4 business days. Other locations typically take 5–7 business days. All orders are fully tracked from dispatch to doorstep.",
       },
       {
         q: "Do you offer free installation?",
@@ -50,7 +51,7 @@ const CATEGORIES = [
     faqs: [
       {
         q: "What warranty do Elegant Galaxy products come with?",
-        a: "All Elegant Galaxy products carry a comprehensive 2-year manufacturer warranty covering manufacturing defects and component failures. Extended warranty plans are also available.",
+        a: WARRANTY_ANSWER,
       },
       {
         q: "How do I get my product repaired?",

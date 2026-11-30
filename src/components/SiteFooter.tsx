@@ -1,6 +1,7 @@
 "use client";
 
 import Link from "next/link";
+import { ORDER_ANSWER } from "@/data/policies";
 
 // ── Footer link columns ───────────────────────────────────────────────────────
 
@@ -347,6 +348,9 @@ export default function SiteFooter() {
           </p>
         </div>
         <div className="mx-auto max-w-[1440px] px-8" style={{ paddingBottom: 18 }}>
+          <p style={{ fontSize: 12, lineHeight: 1.6, color: "rgba(245,245,247,0.55)", marginBottom: 12 }}>
+            {ORDER_ANSWER}
+          </p>
           <a
             href="https://akashawal.com"
             target="_blank"

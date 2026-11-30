@@ -1,18 +1,20 @@
 import Link from "next/link";
 import type { Metadata } from "next";
 import { Shield } from "lucide-react";
+import OrderTermsNotice from "@/components/OrderTermsNotice";
+import { WARRANTY_TERMS } from "@/data/policies";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/support/warranty" },
   title:       "Warranty",
-  description: "Details on Elegant Galaxy's 2-year warranty coverage for LED TVs, washing machines, air coolers, and infrared cooktops.",
+  description: "Elegant Galaxy warranty: full piece-to-piece replacement within 1 year of purchase for LED TVs, washing machines, air coolers, and infrared cooktops.",
 };
 
 const COVERAGE = [
-  { category: "LED TVs",             term: "2 years", note: "Covers panel, mainboard, and power supply defects" },
-  { category: "Washing Machines",    term: "2 years", note: "Covers motor, drum, and electronics defects" },
-  { category: "Air Coolers",         term: "2 years", note: "Covers motor, pump, and body defects" },
-  { category: "Infrared Cooktops",   term: "2 years", note: "Covers heating element and control panel defects" },
+  { category: "LED TVs",             term: "1-year replacement", note: "Covers panel, mainboard, and power supply defects" },
+  { category: "Washing Machines",    term: "1-year replacement", note: "Covers motor, drum, and electronics defects" },
+  { category: "Air Coolers",         term: "1-year replacement", note: "Covers motor, pump, and body defects" },
+  { category: "Infrared Cooktops",   term: "1-year replacement", note: "Covers heating element and control panel defects" },
 ];
 
 const EXCLUSIONS = [
@@ -36,13 +38,26 @@ export default function WarrantyPage() {
             </p>
           </div>
           <h1 style={{ fontSize: 40, fontWeight: 700, letterSpacing: "-0.03em", color: "#f5f5f7", lineHeight: 1.1, marginBottom: 14, maxWidth: 620 }}>
-            Every product, backed for years to come.
+            1-year piece-to-piece replacement warranty.
           </h1>
           <p style={{ fontSize: 16, color: "rgba(245,245,247,0.55)", lineHeight: 1.65, maxWidth: 560 }}>
             All Elegant Galaxy appliances come with a manufacturer warranty covering manufacturing
             defects in materials and workmanship, honoured in-house by our own factory technicians.
           </p>
         </div>
+      </section>
+
+      {/* Warranty terms */}
+      <section className="mx-auto max-w-[1440px] px-8" style={{ paddingTop: 48 }}>
+        <h2 style={{ fontSize: 22, fontWeight: 700, letterSpacing: "-0.02em", color: "#1d1d1f", marginBottom: 20 }}>
+          Warranty terms
+        </h2>
+        <ul style={{ display: "flex", flexDirection: "column", gap: 10, marginBottom: 24 }}>
+          {WARRANTY_TERMS.map((t) => (
+            <li key={t} style={{ fontSize: 15.5, color: "#1d1d1f", lineHeight: 1.6 }}>{t}</li>
+          ))}
+        </ul>
+        <OrderTermsNotice />
       </section>
 
       {/* Coverage table */}

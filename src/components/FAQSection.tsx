@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { ORDER_ANSWER, WARRANTY_ANSWER } from "@/data/policies";
 import { Plus, Minus } from "lucide-react";
 
 // ── Data ──────────────────────────────────────────────────────────────────────
@@ -8,7 +9,7 @@ import { Plus, Minus } from "lucide-react";
 const FAQS = [
   {
     q: "What warranty do Elegant Galaxy products come with?",
-    a: "All Elegant Galaxy products carry a comprehensive 2-year manufacturer warranty covering manufacturing defects and component failures. Extended warranty plans are also available for additional peace of mind.",
+    a: WARRANTY_ANSWER,
   },
   {
     q: "Do you offer no-cost EMI?",
@@ -19,8 +20,8 @@ const FAQS = [
     a: "All repairs are handled in-house by our own factory technicians. Contact the retailer you bought from, or reach our customer care team directly, and we'll walk you through the process.",
   },
   {
-    q: "What is your return policy?",
-    a: "We offer a 30-day hassle-free return policy on all products. Contact our customer support team and we'll arrange a pickup and full refund - no questions asked.",
+    q: "What are your payment and shipping terms?",
+    a: ORDER_ANSWER,
   },
   {
     q: "How long does delivery take?",

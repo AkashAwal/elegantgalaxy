@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { ORDER_TERMS, WARRANTY_TERMS } from "@/data/policies";
 
 export const metadata: Metadata = {
   alternates: { canonical: "/legal/terms" },
@@ -34,7 +35,7 @@ export default function TermsPage() {
     }}>
 
       <p style={{ fontSize: 12, color: "#6e6e73", marginBottom: 32 }}>
-        Last updated: May 2026
+        Last updated: November 2026
       </p>
 
       <p style={p}>
@@ -78,7 +79,19 @@ export default function TermsPage() {
       </ul>
 
       {/* 3 */}
-      <h2 style={h2}>3. Intellectual property</h2>
+      <h2 style={h2}>3. Orders, payment and shipping</h2>
+      <ul style={ul}>
+        {ORDER_TERMS.map(t => <li key={t} style={li}><span style={dot} />{t}</li>)}
+      </ul>
+
+      {/* 4 */}
+      <h2 style={h2}>4. Product warranty</h2>
+      <ul style={ul}>
+        {WARRANTY_TERMS.map(t => <li key={t} style={li}><span style={dot} />{t}</li>)}
+      </ul>
+
+      {/* 5 */}
+      <h2 style={h2}>5. Intellectual property</h2>
       <p style={p}>
         All content on this Website - including text, graphics, logos, images, product
         photographs, and software - is the property of Elegant Galaxy Pvt Ltd or its content
@@ -96,8 +109,8 @@ export default function TermsPage() {
         our prior written consent.
       </p>
 
-      {/* 4 */}
-      <h2 style={h2}>4. User-submitted content</h2>
+      {/* 6 */}
+      <h2 style={h2}>6. User-submitted content</h2>
       <p style={p}>
         If you submit content to us (such as through a contact form, distributor application,
         or feedback mechanism), you grant Elegant Galaxy a non-exclusive, royalty-free licence
@@ -106,16 +119,16 @@ export default function TermsPage() {
         does not infringe any third-party rights.
       </p>
 
-      {/* 5 */}
-      <h2 style={h2}>5. Third-party links</h2>
+      {/* 7 */}
+      <h2 style={h2}>7. Third-party links</h2>
       <p style={p}>
         The Website may contain links to third-party websites for your convenience. These links
         do not constitute an endorsement by Elegant Galaxy. We have no control over the content
         or privacy practices of third-party sites and accept no responsibility for them.
       </p>
 
-      {/* 6 */}
-      <h2 style={h2}>6. Disclaimer of warranties</h2>
+      {/* 8 */}
+      <h2 style={h2}>8. Disclaimer of warranties</h2>
       <p style={p}>
         The Website and its content are provided on an "as is" and "as available" basis without
         warranties of any kind, either express or implied, including but not limited to implied
@@ -127,8 +140,8 @@ export default function TermsPage() {
         without notice.
       </p>
 
-      {/* 7 */}
-      <h2 style={h2}>7. Limitation of liability</h2>
+      {/* 9 */}
+      <h2 style={h2}>9. Limitation of liability</h2>
       <p style={p}>
         To the fullest extent permitted by applicable law, Elegant Galaxy Pvt Ltd, its
         directors, employees, and agents shall not be liable for any indirect, incidental,
@@ -141,8 +154,8 @@ export default function TermsPage() {
         ₹1,000 (Indian Rupees One Thousand).
       </p>
 
-      {/* 8 */}
-      <h2 style={h2}>8. Indemnification</h2>
+      {/* 10 */}
+      <h2 style={h2}>10. Indemnification</h2>
       <p style={p}>
         You agree to indemnify and hold harmless Elegant Galaxy Pvt Ltd and its officers,
         directors, employees, and agents from any claims, damages, or expenses (including
@@ -150,16 +163,16 @@ export default function TermsPage() {
         or applicable law.
       </p>
 
-      {/* 9 */}
-      <h2 style={h2}>9. Changes to these terms</h2>
+      {/* 11 */}
+      <h2 style={h2}>11. Changes to these terms</h2>
       <p style={p}>
         We may revise these Terms of Use at any time by posting an updated version on this page
         with a revised "Last updated" date. Your continued use of the Website after any changes
         constitutes acceptance of the new terms. We encourage you to review this page periodically.
       </p>
 
-      {/* 10 */}
-      <h2 style={h2}>10. Governing law and dispute resolution</h2>
+      {/* 12 */}
+      <h2 style={h2}>12. Governing law and dispute resolution</h2>
       <p style={p}>
         These Terms of Use are governed by and construed in accordance with the laws of the
         Republic of India, without regard to conflict-of-law principles. Any dispute arising
@@ -168,8 +181,8 @@ export default function TermsPage() {
         jurisdiction of the courts in Ghaziabad, Uttar Pradesh, India.
       </p>
 
-      {/* 11 */}
-      <h2 style={h2}>11. Contact us</h2>
+      {/* 13 */}
+      <h2 style={h2}>13. Contact us</h2>
       <p style={p}>
         Questions about these Terms of Use may be directed to:
       </p>

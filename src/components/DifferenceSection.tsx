@@ -27,7 +27,7 @@ type DiffCard = {
 };
 
 const CARDS: DiffCard[] = [
-  { icon: <IconWarranty />,  title: "2-Year Warranty",       desc: "Every product backed by our industry-leading 2-year warranty."          },
+  { icon: <IconWarranty />,  title: "1-Year Replacement",     desc: "Piece-to-piece replacement within 1 year of the purchase date."          },
   { icon: <IconEnergy />,    title: "Energy Efficient",       desc: "5-star rated appliances that save electricity without sacrificing power." },
   { icon: <IconService />,   title: "Factory Repairs",        desc: "Every repair handled in-house by our own technicians - never outsourced." },
   { icon: <IconCertified />, title: "Certified Quality",       desc: "Every product tested and certified to meet strict safety standards."     },
