@@ -24,6 +24,7 @@ const JSON_LD = {
   "@context": "https://schema.org",
   "@type":    "WebSite",
   name:       "Elegant Galaxy",
+  alternateName: ["ElegantGalaxy", "elegantgalaxy.in"],
   url:        "https://elegantgalaxy.in",
   publisher: {
     "@type": "Organization",
