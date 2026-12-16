@@ -2,8 +2,7 @@ import type { Metadata } from "next";
 import Image from "next/image";
 import Link from "next/link";
 import { ChevronRight } from "lucide-react";
-import { PHONE, PHONE_DISPLAY } from "@/data/led-tvs";
-import { REMOTES, REMOTES_LIST_SHARE_URL } from "@/data/remotes";
+import { MODELS, PHONE, PHONE_DISPLAY } from "@/data/led-tvs";
 import EnquireButton from "@/components/EnquireButton";
 import OrderTermsNotice from "@/components/OrderTermsNotice";
 
@@ -11,13 +10,27 @@ export const metadata: Metadata = {
   alternates: { canonical: "/products/led-tvs/remotes" },
   title:       "LED TV Remotes",
   description: "Precision-crafted remotes for every Elegant Galaxy LED TV and Interactive Smart Board model.",
-  openGraph:   { images: [{ url: "/remote-og/remotes.jpg", width: 1200, height: 630, alt: "Elegant Galaxy TV remotes" }] },
-  twitter:     { card: "summary_large_image", images: ["/remote-og/remotes.jpg"] },
 };
 
+// One real remote photo per model, in MODELS order.
+const REMOTE_IMAGES = [
+  "/remote images/remote_1.webp",
+  "/remote images/remote_2.webp",
+  "/remote images/remote_3.webp",
+  "/remote images/remote_5.webp",
+  "/remote images/remote_6.webp",
+  "/remote images/remote_7.webp",
+  "/remote images/remote_8.webp",
+  "/remote images/remote_9.webp",
+];
 
 export default function LedTvsRemotesPage() {
-  const remotes = REMOTES.map((r) => ({ ...r, subtitle: "Precision-Crafted" }));
+  const remotes = MODELS.map((m, i) => ({
+    id:       m.id,
+    subtitle: "Precision-Crafted",
+    name:     `EG TV Remote ${i + 1}`,
+    image:    REMOTE_IMAGES[i % REMOTE_IMAGES.length],
+  }));
 
   return (
     <main id="main-content" style={{ background: "#f5f5f7", minHeight: "100vh" }}>
@@ -116,7 +129,6 @@ export default function LedTvsRemotesPage() {
                 <div style={{ display: "flex", gap: 7, marginTop: 4 }}>
                   <EnquireButton
                     product={r.name}
-                    shareUrl={r.shareUrl}
                     style={{
                       flex:           1,
                       textAlign:      "center",
