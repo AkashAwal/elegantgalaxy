@@ -1,7 +1,7 @@
 "use client";
 
 import { useSearchParams } from "next/navigation";
-import { ORDER_ANSWER, WARRANTY_ANSWER } from "@/data/policies";
+import { CORE_FAQS } from "@/data/core-faqs";
 import { useState, useCallback } from "react";
 import Link from "next/link";
 import { Plus, Minus } from "lucide-react";
@@ -13,22 +13,7 @@ const FAQS = [
     q: "How quickly do you respond?",
     a: "Our sales team responds almost instantly during business hours. Customer care typically replies within a few hours, Mon–Sat, 9 AM – 6 PM IST.",
   },
-  {
-    q: "What warranty do Elegant Galaxy products carry?",
-    a: WARRANTY_ANSWER,
-  },
-  {
-    q: "Do you offer no-cost EMI?",
-    a: "Yes - split your purchase into 3, 6, 9, or 12 monthly instalments across all major banks and credit cards at zero extra cost.",
-  },
-  {
-    q: "Do you offer free installation?",
-    a: "Free expert installation is included with all large appliances including LED TVs and Washing Machines.",
-  },
-  {
-    q: "What are your payment and shipping terms?",
-    a: ORDER_ANSWER,
-  },
+  ...CORE_FAQS,
 ];
 
 // Exact same FAQ item style as the homepage FAQSection

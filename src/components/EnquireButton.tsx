@@ -14,8 +14,10 @@ const WA_BASE       = "https://wa.me/+919540064444";
  * that don't need a dedicated per-product modal with extra details (size,
  * capacity, etc). The contact-form link pre-fills the message via `?enquire=`.
  */
-function GenericEnquireModal({ product, onClose }: { product: string; onClose: () => void }) {
-  const text    = `Hi, I'm interested in the ${product}. Could you share more details?`;
+function GenericEnquireModal({ product, shareUrl, onClose }: { product: string; shareUrl?: string; onClose: () => void }) {
+  // A bare URL in the message makes WhatsApp render a link preview (the page's og:image).
+  const base    = `Hi, I'm interested in the ${product}. Could you share more details?`;
+  const text    = shareUrl ? `${base}\n${shareUrl}` : base;
   const waUrl   = `${WA_BASE}?text=${encodeURIComponent(text)}`;
   const formUrl = `/contact?enquire=${encodeURIComponent(product)}`;
 
@@ -71,12 +73,15 @@ function GenericEnquireModal({ product, onClose }: { product: string; onClose: (
  */
 export default function EnquireButton({
   product,
+  shareUrl,
   children = "Enquire",
   style,
   className,
 }: {
   /** Product name shown in the modal and pre-filled into the contact form. */
   product:    string;
+  /** Absolute page URL appended to the WhatsApp message so it unfurls with that page's OG image. */
+  shareUrl?:  string;
   children?:  ReactNode;
   style?:     CSSProperties;
   className?: string;
@@ -88,7 +93,7 @@ export default function EnquireButton({
       <button type="button" onClick={() => setOpen(true)} className={className} style={{ cursor: "pointer", ...style }}>
         {children}
       </button>
-      {open && <GenericEnquireModal product={product} onClose={() => setOpen(false)} />}
+      {open && <GenericEnquireModal product={product} shareUrl={shareUrl} onClose={() => setOpen(false)} />}
     </>
   );
 }

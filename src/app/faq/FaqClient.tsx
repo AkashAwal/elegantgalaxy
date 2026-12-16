@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { ORDER_ANSWER, WARRANTY_ANSWER } from "@/data/policies";
+import { CORE_FAQS } from "@/data/core-faqs";
 import { useState } from "react";
 import { Plus, Minus } from "lucide-react";
 
@@ -15,10 +15,7 @@ const CATEGORIES = [
         q: "What does Elegant Galaxy make?",
         a: "We design and manufacture LED TVs, washing machines, air coolers, and infrared cooktops for Indian homes, and have done so since 2012.",
       },
-      {
-        q: "Are your products ISI certified?",
-        a: "Yes - all Elegant Galaxy products are ISI certified by the Bureau of Indian Standards, meeting the highest safety and quality benchmarks in the country.",
-      },
+      CORE_FAQS[4],
       {
         q: "Where can I buy Elegant Galaxy products?",
         a: "Our products are sold through authorised distributors and dealer networks in over 500 cities across India, from metros to Tier 3 towns.",
@@ -28,35 +25,15 @@ const CATEGORIES = [
   {
     heading: "Orders & Delivery",
     faqs: [
-      {
-        q: "Do you offer no-cost EMI?",
-        a: "Yes. Split your purchase into 3, 6, 9, or 12 monthly instalments across all major banks and credit cards at zero extra cost.",
-      },
-      {
-        q: "What are your payment and shipping terms?",
-        a: ORDER_ANSWER,
-      },
-      {
-        q: "How long does delivery take?",
-        a: "Most metro cities receive delivery within 2–4 business days. Other locations typically take 5–7 business days. All orders are fully tracked from dispatch to doorstep.",
-      },
-      {
-        q: "Do you offer free installation?",
-        a: "Free expert installation is included with all large appliances including LED TVs and Washing Machines. Our trained technicians set everything up at your doorstep.",
-      },
+      CORE_FAQS[2],
+      CORE_FAQS[3],
     ],
   },
   {
     heading: "Warranty & Service",
     faqs: [
-      {
-        q: "What warranty do Elegant Galaxy products come with?",
-        a: WARRANTY_ANSWER,
-      },
-      {
-        q: "How do I get my product repaired?",
-        a: "All repairs are handled in-house by our own factory technicians. Contact the retailer you bought from, or reach our customer care team directly, and we'll walk you through the process.",
-      },
+      CORE_FAQS[0],
+      CORE_FAQS[1],
       {
         q: "How do I register my warranty?",
         a: "Warranty registration details are on our Warranty page - you'll need your invoice and product serial number.",

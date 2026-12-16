@@ -1,5 +1,5 @@
 import type { Metadata } from "next";
-import { ORDER_ANSWER, WARRANTY_ANSWER } from "@/data/policies";
+import { CORE_FAQS } from "@/data/core-faqs";
 import FaqClient from "./FaqClient";
 
 export const metadata: Metadata = {
@@ -20,26 +20,7 @@ const JSON_LD = {
       name:    "What does Elegant Galaxy make?",
       acceptedAnswer: { "@type": "Answer", text: "We design and manufacture LED TVs, washing machines, air coolers, and infrared cooktops for Indian homes, and have done so since 2012." },
     },
-    {
-      "@type": "Question",
-      name:    "Are your products ISI certified?",
-      acceptedAnswer: { "@type": "Answer", text: "Yes - all Elegant Galaxy products are ISI certified by the Bureau of Indian Standards, meeting the highest safety and quality benchmarks in the country." },
-    },
-    {
-      "@type": "Question",
-      name:    "Do you offer no-cost EMI?",
-      acceptedAnswer: { "@type": "Answer", text: "Yes. Split your purchase into 3, 6, 9, or 12 monthly instalments across all major banks and credit cards at zero extra cost." },
-    },
-    {
-      "@type": "Question",
-      name:    "What are your payment and shipping terms?",
-      acceptedAnswer: { "@type": "Answer", text: ORDER_ANSWER },
-    },
-    {
-      "@type": "Question",
-      name:    "What warranty do Elegant Galaxy products come with?",
-      acceptedAnswer: { "@type": "Answer", text: WARRANTY_ANSWER },
-    },
+    ...CORE_FAQS.map((f) => ({ "@type": "Question", name: f.q, acceptedAnswer: { "@type": "Answer", text: f.a } })),
     {
       "@type": "Question",
       name:    "How do I become an Elegant Galaxy distributor?",

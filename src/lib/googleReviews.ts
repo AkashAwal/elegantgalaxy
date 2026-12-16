@@ -30,11 +30,6 @@ const FALLBACK_REVIEWS: ReviewItem[] = [
     rating: 5,
   },
   {
-    quote:  "Free installation was a lifesaver - the technician arrived on time and even walked us through the app setup. Great after-sales support.",
-    name:   "Rohan Mehta",
-    rating: 5,
-  },
-  {
     quote:  "Bought the commercial cooler for our shop and it handles the summer heat effortlessly. Runs quiet enough that customers don't even notice it.",
     name:   "Anitha Reddy",
     rating: 5,

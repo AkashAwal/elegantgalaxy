@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import EnquireButton from "@/components/EnquireButton";
+import { REMOTES_LIST_SHARE_URL } from "@/data/remotes";
 
 // ── Remote photos ─────────────────────────────────────────────────────────────
 
@@ -109,6 +110,7 @@ export default function RemotesSection() {
           </Link>
           <EnquireButton
             product="TV Remote"
+            shareUrl={REMOTES_LIST_SHARE_URL}
             style={{
               display:        "inline-flex",
               alignItems:     "center",
