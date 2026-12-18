@@ -3,6 +3,7 @@ import { BLOG_POSTS }  from "@/data/blog-posts";
 import { ARTICLES }    from "@/data/support-articles";
 import { MODELS as TV_MODELS }      from "@/data/led-tvs";
 import { MODELS as COOLER_MODELS }  from "@/data/air-coolers";
+import { CITIES } from "@/data/cities";
 
 const BASE = "https://elegantgalaxy.in";
 
@@ -118,6 +119,14 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority:        0.6,
   }));
 
+  // ── City pages ─────────────────────────────────────────────────────────────
+  const cities: MetadataRoute.Sitemap = CITIES.map((c) => ({
+    url:             `${BASE}/cities/${c.slug}`,
+    lastModified:    now,
+    changeFrequency: "monthly" as const,
+    priority:        0.6,
+  }));
+
   // ── Blog posts ────────────────────────────────────────────────────────────
   const blog: MetadataRoute.Sitemap = BLOG_POSTS.map(post => ({
     url:             `${BASE}/blog/${post.slug}`,
@@ -134,5 +143,5 @@ export default function sitemap(): MetadataRoute.Sitemap {
     priority:        0.65,
   }));
 
-  return [...core, ...productCategories, ...productSubPages, ...productDetails, ...blog, ...support];
+  return [...core, ...productCategories, ...productSubPages, ...productDetails, ...cities, ...blog, ...support];
 }

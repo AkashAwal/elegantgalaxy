@@ -1841,4 +1841,189 @@ export const BLOG_POSTS: BlogPost[] = [
     ],
   },
 
+  // ── 23 ── Air cooler vs air conditioner ───────────────────────────────────────
+  {
+    slug:        "air-cooler-vs-air-conditioner",
+    title:       "Air Cooler vs Air Conditioner: Which Is Right for Your Home?",
+    excerpt:     "Both beat the heat, but in very different ways. Here is how running cost, humidity, fresh air, and upfront spend compare, and when an air cooler is the smarter buy.",
+    category:    "comparison",
+    readTime:    6,
+    publishedAt: "2026-12-15",
+    author:      { name: "Elegant Galaxy", role: "Team" },
+    tags:        ["air cooler", "air conditioner", "comparison", "electricity bill", "summer", "India"],
+    relatedSlugs: ["air-cooler-buying-tips", "choose-air-cooler-size-for-room", "lower-electricity-bill-appliances"],
+    content: [
+      {
+        type: "text",
+        body: "Every summer the same question comes up: should you buy an air conditioner or an air cooler? They solve the same problem, but they work on completely different principles, and the right answer depends on your climate, your room, and what you are willing to spend each month. This guide compares the two honestly, including the situations where an air cooler is the wrong choice.",
+      },
+      {
+        type: "text",
+        heading: "How Each One Actually Cools",
+        body: "An air conditioner removes heat and moisture from a closed room using a refrigerant cycle, and dumps that heat outside through an outdoor unit. An air cooler works by evaporation: a fan pulls warm air through wet honeycomb pads, the water evaporates, and the air that comes out is cooler and slightly more humid. There is no refrigerant and no outdoor unit, which is why a cooler is so much simpler and cheaper to run. Our [seven-point list of what to know before buying an air cooler](/blog/air-cooler-buying-tips) goes deeper on the humidity limits of this approach.",
+      },
+      {
+        type: "table",
+        heading: "Air Cooler vs Air Conditioner at a Glance",
+        headers: ["Factor", "Air Cooler", "Air Conditioner"],
+        rows: [
+          ["Cooling method",    "Evaporation through wet pads",           "Refrigerant cycle, heat moved outdoors"],
+          ["Best climate",      "Hot and dry (low humidity)",             "Works in any humidity, including coastal"],
+          ["Room condition",    "Needs a window or door open for airflow", "Needs a sealed room to work well"],
+          ["Fresh air",         "Constantly brings in outside air",       "Recirculates the same indoor air"],
+          ["Installation",      "Plug in and fill with water",            "Professional installation and an outdoor unit"],
+          ["Portability",       "Rolls from room to room on wheels",      "Fixed in one room"],
+          ["Running power",     "A fraction of an AC",                    "Typically over 1,000W while the compressor runs"],
+        ],
+      },
+      {
+        type: "text",
+        heading: "Running Cost: Where an Air Cooler Wins by a Distance",
+        body: "An air conditioner's compressor is the biggest power draw in most homes during summer, and it typically pulls well over 1,000W while running. Our domestic air coolers run on a 93W motor with a rated load of 180W, and the commercial range on a 120W motor with a 300W load. Even a large commercial cooler uses far less electricity than a single room air conditioner, and that gap shows up month after month. If a high electricity bill is the reason you are searching, our guide on [lowering your electricity bill without sacrificing comfort](/blog/lower-electricity-bill-appliances) shows how much of it comes from cooling.",
+      },
+      {
+        type: "text",
+        heading: "Humidity: Where an Air Cooler Loses",
+        body: "This is the honest limit. Evaporative cooling needs dry air to work. Once humidity climbs past roughly 60 percent, the air cannot absorb much more water, and the cooling effect drops sharply. In dry-heat regions during April to June, a cooler is excellent. In coastal cities or during the monsoon, an air conditioner will do a noticeably better job. If you live somewhere that stays humid most of the year, buy the air conditioner and do not feel bad about it.",
+      },
+      {
+        type: "warning",
+        body: "Do not buy an air cooler on the assumption that it will behave like an AC in a humid city. Check your area's pre-monsoon humidity first, because that single number decides whether a cooler will feel brilliant or disappointing.",
+      },
+      {
+        type: "text",
+        heading: "Fresh Air and Health",
+        body: "Because a cooler keeps pulling outside air through the room, the air never goes stale, which many people find more comfortable than a sealed, recirculated AC room. It also does not dry the air out the way an air conditioner can, so there is less of that dry throat and tight skin feeling after a night in a closed bedroom. The trade-off is that the room is never fully sealed, so a cooler works best with a window or door slightly open on the opposite wall.",
+      },
+      {
+        type: "list",
+        heading: "When an Air Cooler Is the Smarter Buy",
+        items: [
+          "You live in a hot, dry region where summer humidity stays low",
+          "You want to keep your monthly electricity bill down through the hottest months",
+          "You need to cool a large or open space, such as a shop, workshop, or hall, where sealing the room is not practical",
+          "You rent, or move often, and want something portable with no installation",
+          "You prefer a constant supply of fresh outside air over a sealed room",
+        ],
+      },
+      {
+        type: "list",
+        heading: "When an Air Conditioner Is the Better Choice",
+        items: [
+          "Your city is humid for most of the year, including coastal areas and the monsoon",
+          "You need a cool, sealed, dust-free bedroom, for example for a light sleeper or an infant",
+          "You want a precise temperature you can set and hold",
+        ],
+      },
+      {
+        type: "tip",
+        body: "Many households end up using both: the air conditioner for the humid months and the bedroom, and an air cooler for the dry stretch and the living space. Running a cooler in the shoulder weeks means the AC stays off for far more of the year.",
+      },
+      {
+        type: "text",
+        heading: "Choosing an Air Cooler That Actually Keeps Up",
+        body: "If a cooler suits your climate, matching it to the space is what decides your experience. Our [domestic air coolers](/products/air-coolers?type=domestic) are tuned for bedrooms and living rooms, with models like the [ICE WIND](/products/air-coolers/d-ice-wind) and [WIND STORM](/products/air-coolers/d-wind-storm), while the [commercial range](/products/air-coolers?type=commercial) is built for shops and halls. Not sure which category you need? Read [how to choose the right air cooler size for your room](/blog/choose-air-cooler-size-for-room), and once you have one, our [first-time setup guide](/support/air-cooler-setup) gets it cooling properly from day one.",
+      },
+      {
+        type: "cta",
+        heading: "See the Full Air Cooler Range",
+        body: "Compare commercial and domestic air coolers side by side, with full specifications, capacities, and pricing for every model.",
+        href: "/products/air-coolers",
+        label: "View All Air Coolers",
+      },
+      {
+        type: "text",
+        heading: "Still Deciding?",
+        body: "Tell us your city, the size of the space, and how many hours a day you want cooling, and our team will tell you honestly whether a cooler fits. [Get in touch](/contact) and we will help you decide.",
+      },
+    ],
+  },
+
+  // ── 24 ── Choosing an air cooler by room size ─────────────────────────────────
+  {
+    slug:        "choose-air-cooler-size-for-room",
+    title:       "How to Choose the Right Air Cooler Size for Your Room or Shop",
+    excerpt:     "Tank litres, air delivery, and motor wattage all matter, but the right model starts with your floor area and daily hours. Here is a simple way to pick from the Elegant Galaxy range.",
+    category:    "buying-guide",
+    readTime:    6,
+    publishedAt: "2026-12-16",
+    author:      { name: "Elegant Galaxy", role: "Team" },
+    tags:        ["air cooler", "buying guide", "room size", "commercial air cooler", "domestic air cooler"],
+    relatedSlugs: ["commercial-vs-domestic-air-cooler", "air-cooler-features-explained", "air-cooler-vs-air-conditioner"],
+    content: [
+      {
+        type: "text",
+        body: "Most air cooler disappointments come down to one mistake: the cooler was too small for the space, or the wrong type for how it would be used. Size is not just about tank litres. It is the combination of floor area, hours of use, and how open the space is. This guide gives you a simple process to pick the right model from the [Elegant Galaxy air cooler range](/products/air-coolers).",
+      },
+      {
+        type: "text",
+        heading: "Step 1: Measure Your Space and Note How Open It Is",
+        body: "Multiply length by width to get the floor area in square feet, then ask how enclosed the space is. A closed bedroom behaves very differently from a shop with a rolled-up shutter. As a working rule, anything above about 300 sq ft is commercial cooler territory, which our guide on [commercial versus domestic air coolers](/blog/commercial-vs-domestic-air-cooler) explains in more detail. Below that, a domestic cooler is usually the better fit.",
+      },
+      {
+        type: "text",
+        heading: "Step 2: Count the Hours It Will Run",
+        body: "A bedroom cooler that runs overnight for six to ten hours has a different job from a shop cooler that runs 10 to 14 hours a day. Long, continuous duty favours the larger tank and the 120W motor of the commercial range, which is built for all-day operation. Short, intermittent use suits the quieter, more compact domestic models.",
+      },
+      {
+        type: "table",
+        heading: "Which Model for Which Space",
+        headers: ["Space", "Suggested Type", "Models to Look At"],
+        rows: [
+          ["Bedroom",                      "Domestic, 90L",                  "ICE WIND, WIND STORM"],
+          ["Living room or small office",  "Domestic, 110L",                 "ICE WIND+, WIND STORM+"],
+          ["Small shop or showroom",       "Commercial, 100L",               "Any ICE COOL or ICE STORM model"],
+          ["Large shop or workshop",       "Commercial, 130L",               "Any ICE COOL or ICE STORM model"],
+          ["Hall, godown, or factory floor", "Commercial, 160L",             "Any ICE COOL or ICE STORM model, one unit per zone"],
+        ],
+      },
+      {
+        type: "text",
+        heading: "Bedrooms and Living Rooms",
+        body: "For a bedroom, the 90L [ICE WIND](/products/air-coolers/d-ice-wind) and [WIND STORM](/products/air-coolers/d-wind-storm) cover the job, with a 93W motor and three-side honeycomb pads that pull air in from all around the unit. If your living room is larger or the cooler will run for long stretches, step up to the 110L [ICE WIND+](/products/air-coolers/d-ice-wind-plus) or [WIND STORM+](/products/air-coolers/d-wind-storm-plus), which carry more water and run longer between refills. You can browse the whole [domestic range](/products/air-coolers?type=domestic) in one place.",
+      },
+      {
+        type: "text",
+        heading: "Shops, Workshops, and Halls",
+        body: "For commercial spaces, the range runs from 100L to 160L, with air delivery of around 8,000 CMH. The [ICE COOL](/products/air-coolers/c-ice-cool) and [ICE STORM](/products/air-coolers/c-ice-storm) use a single honeycomb side, which throws air in one direction, ideal for a counter or a fixed spot facing the floor. The [ICE COOL+](/products/air-coolers/c-ice-cool-plus) and [ICE STORM+](/products/air-coolers/c-ice-storm-plus) add three-side pads for all-round cooling in an open area. The [full commercial range](/products/air-coolers?type=commercial) lists every capacity.",
+      },
+      {
+        type: "list",
+        heading: "Quick Sizing Rules of Thumb",
+        items: [
+          "When in doubt, size up. A cooler running comfortably below its limit lasts far longer than a smaller one pushed all day",
+          "For a space that is more than one room, plan one cooler per zone rather than one large unit at the centre",
+          "Check motor wattage, fan size, and air delivery together, not tank litres alone",
+          "Pick a single-side model for a fixed direction, and a three-side model for the middle of an open room",
+          "Leave a window or door open on the opposite wall so the air can circulate",
+        ],
+      },
+      {
+        type: "tip",
+        body: "Ratings assume an open, well-ventilated space. In a furnished, semi-closed room the real-world coverage is lower, so buy for slightly more than your measured area. Our breakdown of [every feature on our air coolers](/blog/air-cooler-features-explained) explains how air delivery and motor size work together.",
+      },
+      {
+        type: "warning",
+        body: "Do not put a domestic cooler in a commercial space to save money. The smaller motor and tank are not built for long duty cycles, and the pump and blower will wear out much sooner than expected.",
+      },
+      {
+        type: "text",
+        heading: "Before You Commit: Is a Cooler Right for Your Climate?",
+        body: "Even a perfectly sized cooler will underperform if your area stays humid. If you are comparing it with an AC, read our honest comparison of [air coolers versus air conditioners](/blog/air-cooler-vs-air-conditioner) first. Once you have bought one, set it up properly using our [first-time setup guide](/support/air-cooler-setup) and keep it healthy with the [seasonal maintenance checklist](/blog/air-cooler-maintenance-checklist).",
+      },
+      {
+        type: "cta",
+        heading: "Find Your Air Cooler",
+        body: "Browse every commercial and domestic model with full specifications and capacities, then enquire directly for pricing.",
+        href: "/products/air-coolers",
+        label: "View All Air Coolers",
+      },
+      {
+        type: "text",
+        heading: "Want a Second Opinion?",
+        body: "Send us your floor area, how many hours a day you will run it, and whether the space is open or enclosed, and we will recommend a model. [Get in touch](/contact) and our team will help.",
+      },
+    ],
+  },
+
 ];
