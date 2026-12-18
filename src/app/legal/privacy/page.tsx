@@ -188,8 +188,8 @@ export default function PrivacyPage() {
       </ul>
       <p style={p}>
         To exercise any of these rights, write to us at{" "}
-        <a href="mailto:support@elegantgalaxy.in" style={{ color: "#0071e3", textDecoration: "none" }}>
-          support@elegantgalaxy.in
+        <a href="mailto:contact@elegantgalaxy.in" style={{ color: "#0071e3", textDecoration: "none" }}>
+          contact@elegantgalaxy.in
         </a>. We will respond within 30 days.
       </p>
 
@@ -244,8 +244,8 @@ export default function PrivacyPage() {
         GSTIN: 09AAFCE8346R1ZR<br />
         MSME: UDYAM-UP-28-0011627<br />
         ISO 9001:2015<br />
-        <a href="mailto:support@elegantgalaxy.in" style={{ color: "#0071e3", textDecoration: "none" }}>
-          support@elegantgalaxy.in
+        <a href="mailto:contact@elegantgalaxy.in" style={{ color: "#0071e3", textDecoration: "none" }}>
+          contact@elegantgalaxy.in
         </a>
       </div>
 

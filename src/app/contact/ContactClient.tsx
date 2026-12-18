@@ -270,8 +270,7 @@ export default function ContactClient() {
 
           {/* Email cards */}
           {[
-            { label: "Sales",   address: "sales@elegantgalaxy.in",   sub: "Product & distributor enquiries" },
-            { label: "Support", address: "support@elegantgalaxy.in", sub: "Orders, warranty & general help"  },
+            { label: "Email", address: "contact@elegantgalaxy.in", sub: "Enquiries, orders, warranty & general help" },
           ].map(item => (
             <a key={item.label} href={`mailto:${item.address}`} style={{ textDecoration: "none", display: "block", marginTop: 10 }}>
               <div style={{
