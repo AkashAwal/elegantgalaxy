@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import BlogClient from "./BlogClient";
 import { BLOG_POSTS } from "@/data/blog-posts";
 
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbSchema } from "@/lib/schema";
 // ── In-page Suspense fallback ─────────────────────────────────────────────────
 // Matches the card grid shape so content snaps in without a layout jump.
 
@@ -64,6 +66,7 @@ export const metadata: Metadata = {
 export default function BlogPage() {
   return (
     <main id="main-content" className="bg-[#f5f5f7] min-h-screen">
+      <JsonLd data={breadcrumbSchema([{ name: "Blog", path: "/blog" }])} />
 
       {/* ── Hero ───────────────────────────────────────────────────────────── */}
       <div style={{ background: "#1d1d1f", paddingTop: 64, paddingBottom: 64 }}>

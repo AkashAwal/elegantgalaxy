@@ -1,5 +1,7 @@
 import type { Metadata } from "next";
 
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   alternates: { canonical: "/legal/cookies" },
   title:       "Cookie Policy",
@@ -94,6 +96,7 @@ export default function CookiesPage() {
       background: "#fff", borderRadius: 20,
       padding: "44px 52px", boxShadow: "0 2px 16px rgba(0,0,0,0.06)",
     }}>
+      <JsonLd data={breadcrumbSchema([{ name: "Cookie Policy", path: "/legal/cookies" }])} />
 
       <p style={{ fontSize: 12, color: "#6e6e73", marginBottom: 32 }}>
         Last updated: May 2026

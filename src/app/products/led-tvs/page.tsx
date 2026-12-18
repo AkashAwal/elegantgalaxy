@@ -5,6 +5,8 @@ import { MODELS, tvImageAlt } from "@/data/led-tvs";
 import { TvIcon } from "./LedTvsClient";
 import RemotesSection from "@/components/RemotesSection";
 
+import JsonLd from "@/components/JsonLd";
+import { tvItemList, breadcrumbSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   alternates: { canonical: "/products/led-tvs" },
   title: "LED TVs",
@@ -20,6 +22,8 @@ export const metadata: Metadata = {
 export default function LedTvsPage() {
   return (
     <main id="main-content" style={{ background: "#f5f5f7", minHeight: "100vh" }}>
+      <JsonLd data={tvItemList()} />
+      <JsonLd data={breadcrumbSchema([{ name: "Products", path: "/products" }, { name: "LED TVs", path: "/products/led-tvs" }])} />
 
       {/* Header */}
       <section style={{ background: "#fff", borderBottom: "1px solid rgba(0,0,0,0.07)" }}>

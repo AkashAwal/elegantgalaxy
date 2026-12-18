@@ -7,6 +7,8 @@ import BackToTop from "@/components/BackToTop";
 import WhatsAppFloat from "@/components/WhatsAppFloat";
 import CookieConsentBanner from "@/components/CookieConsentBanner";
 
+import JsonLd from "@/components/JsonLd";
+import { siteGraph } from "@/lib/schema";
 const inter = Inter({
   subsets: ["latin"],
   variable: "--font-inter",
@@ -98,6 +100,7 @@ export default function RootLayout({
         >
           Skip to content
         </a>
+        <JsonLd data={siteGraph()} />
         <Navbar />
         {children}
         <SiteFooter />

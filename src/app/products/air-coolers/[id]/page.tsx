@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import { MODELS } from "@/data/air-coolers";
 import CoolerDetailClient from "./CoolerDetailClient";
 
+import JsonLd from "@/components/JsonLd";
+import { coolerProductSchema, breadcrumbSchema } from "@/lib/schema";
 export async function generateStaticParams() {
   return MODELS.map((m) => ({ id: m.id }));
 }
@@ -29,5 +31,11 @@ export default async function CoolerDetailPage({
   const model  = MODELS.find((m) => m.id === id);
   if (!model) notFound();
 
-  return <CoolerDetailClient model={model} />;
+  return (
+    <>
+      <JsonLd data={coolerProductSchema(model)} />
+      <JsonLd data={breadcrumbSchema([{ name: "Products", path: "/products" }, { name: "Air Coolers", path: "/products/air-coolers" }, { name: `${model.name} Air Cooler`, path: `/products/air-coolers/${model.id}` }])} />
+      <CoolerDetailClient model={model} />
+    </>
+  );
 }

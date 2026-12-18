@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 
+import JsonLd from "@/components/JsonLd";
+import { webPageSchema, breadcrumbSchema } from "@/lib/schema";
 // ── SEO metadata ──────────────────────────────────────────────────────────────
 
 export const metadata: Metadata = {
@@ -12,51 +14,6 @@ export const metadata: Metadata = {
     title:       "About Elegant Galaxy",
     description: "Built for Indian homes since 2012. LED TVs, washing machines, air coolers, and infrared cooktops.",
     type:        "website",
-  },
-};
-
-// ── Structured data ───────────────────────────────────────────────────────────
-
-const JSON_LD = {
-  "@context": "https://schema.org",
-  "@type":    "Organization",
-  name:        "Elegant Galaxy",
-  description: "Indian home appliance brand making LED TVs, washing machines, air coolers, and infrared cooktops since 2012.",
-  foundingDate: "2012",
-  foundingLocation: {
-    "@type":        "Place",
-    addressCountry: "IN",
-  },
-  url:  "https://elegantgalaxy.in",
-  logo: "https://elegantgalaxy.in/logo.png",
-  contactPoint: [
-    {
-      "@type":            "ContactPoint",
-      telephone:          "+91-9540699333",
-      contactType:        "customer service",
-      availableLanguage:  ["English", "Hindi"],
-      hoursAvailable:     "Mo-Sa 09:00-18:00",
-    },
-    {
-      "@type":           "ContactPoint",
-      telephone:         "+91-9540064444",
-      contactType:       "sales",
-      availableLanguage: ["English", "Hindi"],
-    },
-  ],
-  areaServed: {
-    "@type": "Country",
-    name:    "India",
-  },
-  hasOfferCatalog: {
-    "@type": "OfferCatalog",
-    name:    "Elegant Galaxy Appliances",
-    itemListElement: [
-      { "@type": "Offer", itemOffered: { "@type": "Product", name: "LED Televisions",    description: "32 to 75 inch displays in HD, Full HD, and 4K" } },
-      { "@type": "Offer", itemOffered: { "@type": "Product", name: "Washing Machines",   description: "Semi-automatic models from 7 kg to 12 kg" } },
-      { "@type": "Offer", itemOffered: { "@type": "Product", name: "Air Coolers",        description: "Commercial and domestic coolers from 90 L to 160 L" } },
-      { "@type": "Offer", itemOffered: { "@type": "Product", name: "Infrared Cooktops",  description: "Single and double-burner cooktops with touch controls" } },
-    ],
   },
 };
 
@@ -123,11 +80,8 @@ const PRINCIPLES = [
 export default function AboutPage() {
   return (
     <main id="main-content">
-      {/* JSON-LD structured data */}
-      <script
-        type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
-      />
+      <JsonLd data={webPageSchema({ type: "AboutPage", name: "About Elegant Galaxy", description: "Home appliances built for Indian households since 2012 - LED TVs, washing machines, air coolers, and infrared cooktops, sold in 500+ cities.", path: "/about" })} />
+      <JsonLd data={breadcrumbSchema([{ name: "About", path: "/about" }])} />
 
       {/* ── Hero ─────────────────────────────────────────────────────────────── */}
       <section style={{ background: "#1d1d1f", paddingTop: 80, paddingBottom: 88 }}>

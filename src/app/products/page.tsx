@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
 
+import JsonLd from "@/components/JsonLd";
+import { webPageSchema, itemListSchema, breadcrumbSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   alternates: { canonical: "/products" },
   title: "Products",
@@ -60,6 +62,9 @@ const CATEGORIES = [
 export default function ProductsPage() {
   return (
     <main id="main-content" style={{ background: "#f5f5f7", minHeight: "100vh" }}>
+      <JsonLd data={webPageSchema({ type: "CollectionPage", name: "Products", description: "LED TVs, Washing Machines, Air Coolers, and Infrared Cooktops built for Indian homes.", path: "/products" })} />
+      <JsonLd data={itemListSchema("Elegant Galaxy product categories", CATEGORIES.map((c) => ({ name: c.label, path: c.href })))} />
+      <JsonLd data={breadcrumbSchema([{ name: "Products", path: "/products" }])} />
 
       {/* Header */}
       <section style={{ background: "#fff", borderBottom: "1px solid rgba(0,0,0,0.07)" }}>

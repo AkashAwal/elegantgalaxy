@@ -7,6 +7,8 @@ import {
   type Section, type SupportArticle,
 } from "@/data/support-articles";
 
+import JsonLd from "@/components/JsonLd";
+import { supportArticleSchema, breadcrumbSchema } from "@/lib/schema";
 // ── Static generation ─────────────────────────────────────────────────────────
 
 export async function generateStaticParams() {
@@ -295,6 +297,8 @@ export default async function ArticlePage(
 
   return (
     <main id="main-content" className="bg-[#f5f5f7] min-h-screen">
+      <JsonLd data={supportArticleSchema(article)} />
+      <JsonLd data={breadcrumbSchema([{ name: "Support", path: "/support" }, { name: article.title, path: `/support/${article.slug}` }])} />
       <div className="mx-auto max-w-[1440px] px-8" style={{ paddingTop: 40, paddingBottom: 88 }}>
 
         {/* ── Breadcrumb ──────────────────────────────────────────────────── */}

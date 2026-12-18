@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { ORDER_TERMS, WARRANTY_TERMS } from "@/data/policies";
 
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   alternates: { canonical: "/legal/terms" },
   title:       "Terms of Use",
@@ -33,6 +35,7 @@ export default function TermsPage() {
       background: "#fff", borderRadius: 20,
       padding: "44px 52px", boxShadow: "0 2px 16px rgba(0,0,0,0.06)",
     }}>
+      <JsonLd data={breadcrumbSchema([{ name: "Terms of Use", path: "/legal/terms" }])} />
 
       <p style={{ fontSize: 12, color: "#6e6e73", marginBottom: 32 }}>
         Last updated: November 2026

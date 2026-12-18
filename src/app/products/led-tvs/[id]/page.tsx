@@ -3,6 +3,8 @@ import { notFound } from "next/navigation";
 import { MODELS } from "@/data/led-tvs";
 import TvDetailClient from "./TvDetailClient";
 
+import JsonLd from "@/components/JsonLd";
+import { tvProductSchema, breadcrumbSchema } from "@/lib/schema";
 export async function generateStaticParams() {
   return MODELS.map((m) => ({ id: m.id }));
 }
@@ -29,5 +31,11 @@ export default async function TvDetailPage({
   const model  = MODELS.find((m) => m.id === id);
   if (!model) notFound();
 
-  return <TvDetailClient model={model} />;
+  return (
+    <>
+      <JsonLd data={tvProductSchema(model)} />
+      <JsonLd data={breadcrumbSchema([{ name: "Products", path: "/products" }, { name: "LED TVs", path: "/products/led-tvs" }, { name: model.platform, path: `/products/led-tvs/${model.id}` }])} />
+      <TvDetailClient model={model} />
+    </>
+  );
 }

@@ -3,6 +3,8 @@ import type { Metadata } from "next";
 import SupportClient from "./SupportClient";
 import { ARTICLES } from "@/data/support-articles";
 
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbSchema } from "@/lib/schema";
 // ── In-page Suspense fallback ─────────────────────────────────────────────────
 
 const SHIMMER = `
@@ -62,6 +64,7 @@ export default function SupportPage() {
 
   return (
     <main id="main-content" className="bg-[#f5f5f7] min-h-screen">
+      <JsonLd data={breadcrumbSchema([{ name: "Support", path: "/support" }])} />
 
       {/* ── Hero ───────────────────────────────────────────────────────────── */}
       <div style={{ background: "#1d1d1f", paddingTop: 64, paddingBottom: 64 }}>

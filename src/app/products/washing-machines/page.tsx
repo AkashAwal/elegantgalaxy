@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import WashingMachinesClient from "./WashingMachinesClient";
 
+import JsonLd from "@/components/JsonLd";
+import { washerProductSchema, breadcrumbSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   alternates: { canonical: "/products/washing-machines" },
   title: "Washing Machines",
@@ -14,5 +16,11 @@ export const metadata: Metadata = {
 };
 
 export default function WashingMachinesPage() {
-  return <WashingMachinesClient />;
+  return (
+    <>
+      <JsonLd data={washerProductSchema()} />
+      <JsonLd data={breadcrumbSchema([{ name: "Products", path: "/products" }, { name: "Washing Machines", path: "/products/washing-machines" }])} />
+      <WashingMachinesClient />
+    </>
+  );
 }

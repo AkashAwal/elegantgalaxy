@@ -6,6 +6,8 @@ import { MODELS, PHONE, PHONE_DISPLAY } from "@/data/led-tvs";
 import EnquireButton from "@/components/EnquireButton";
 import OrderTermsNotice from "@/components/OrderTermsNotice";
 
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   alternates: { canonical: "/products/led-tvs/remotes" },
   title:       "LED TV Remotes",
@@ -34,6 +36,7 @@ export default function LedTvsRemotesPage() {
 
   return (
     <main id="main-content" style={{ background: "#f5f5f7", minHeight: "100vh" }}>
+      <JsonLd data={breadcrumbSchema([{ name: "Products", path: "/products" }, { name: "LED TVs", path: "/products/led-tvs" }, { name: "Remotes", path: "/products/led-tvs/remotes" }])} />
 
       {/* Order terms, kept at the top of the page */}
       <div className="mx-auto max-w-[1440px] px-8" style={{ paddingTop: 20 }}>

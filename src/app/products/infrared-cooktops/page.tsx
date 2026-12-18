@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import InfraredCooktopsClient from "./InfraredCooktopsClient";
 
+import JsonLd from "@/components/JsonLd";
+import { cooktopProductSchema, breadcrumbSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   alternates: { canonical: "/products/infrared-cooktops" },
   title: "Infrared Cooktops",
@@ -14,5 +16,11 @@ export const metadata: Metadata = {
 };
 
 export default function InfraredCooktopsPage() {
-  return <InfraredCooktopsClient />;
+  return (
+    <>
+      <JsonLd data={cooktopProductSchema()} />
+      <JsonLd data={breadcrumbSchema([{ name: "Products", path: "/products" }, { name: "Infrared Cooktops", path: "/products/infrared-cooktops" }])} />
+      <InfraredCooktopsClient />
+    </>
+  );
 }

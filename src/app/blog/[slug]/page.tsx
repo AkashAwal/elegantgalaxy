@@ -8,6 +8,8 @@ import {
 } from "@/data/blog-posts";
 import ShareButtons from "@/components/ShareButtons";
 
+import JsonLd from "@/components/JsonLd";
+import { blogPostingSchema, breadcrumbSchema } from "@/lib/schema";
 // ── Static generation ─────────────────────────────────────────────────────────
 
 export async function generateStaticParams() {
@@ -337,6 +339,8 @@ export default async function BlogPostPage(
 
   return (
     <main id="main-content" className="bg-[#f5f5f7] min-h-screen">
+      <JsonLd data={blogPostingSchema(post)} />
+      <JsonLd data={breadcrumbSchema([{ name: "Blog", path: "/blog" }, { name: post.title, path: `/blog/${post.slug}` }])} />
 
       {/* ── Gradient header ──────────────────────────────────────────────────── */}
       <div style={{ background: meta.gradient, paddingTop: 56, paddingBottom: 56 }}>

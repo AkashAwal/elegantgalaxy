@@ -2,6 +2,8 @@ import { Suspense } from "react";
 import type { Metadata } from "next";
 import ContactClient from "./ContactClient";
 
+import JsonLd from "@/components/JsonLd";
+import { webPageSchema, localBusinessSchema, breadcrumbSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   alternates: { canonical: "/contact" },
   title:       "Contact",
@@ -16,6 +18,9 @@ function ContactSkeleton() {
 export default function ContactPage() {
   return (
     <main id="main-content" className="bg-[#f5f5f7] min-h-screen">
+      <JsonLd data={webPageSchema({ type: "ContactPage", name: "Contact Elegant Galaxy", description: "Get in touch with the Elegant Galaxy team. Customer care and sales enquiries.", path: "/contact" })} />
+      <JsonLd data={localBusinessSchema()} />
+      <JsonLd data={breadcrumbSchema([{ name: "Contact", path: "/contact" }])} />
 
       {/* ── Hero ─────────────────────────────────────────────────────────────── */}
       <section style={{ background: "#1d1d1f", paddingTop: 80, paddingBottom: 88 }}>

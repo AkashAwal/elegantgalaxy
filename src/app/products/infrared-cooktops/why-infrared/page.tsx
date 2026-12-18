@@ -2,6 +2,8 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { Flame } from "lucide-react";
 
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   alternates: { canonical: "/products/infrared-cooktops/why-infrared" },
   title:       "Why Infrared?",
@@ -20,6 +22,7 @@ const POINTS = [
 export default function WhyInfraredPage() {
   return (
     <main id="main-content" style={{ background: "#f5f5f7", minHeight: "100vh" }}>
+      <JsonLd data={breadcrumbSchema([{ name: "Products", path: "/products" }, { name: "Infrared Cooktops", path: "/products/infrared-cooktops" }, { name: "Why Infrared?", path: "/products/infrared-cooktops/why-infrared" }])} />
 
       <section style={{ background: "#18181b" }}>
         <div className="mx-auto max-w-[1440px] px-8" style={{ paddingTop: 56, paddingBottom: 56 }}>

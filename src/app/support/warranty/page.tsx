@@ -4,6 +4,8 @@ import { Shield } from "lucide-react";
 import OrderTermsNotice from "@/components/OrderTermsNotice";
 import { WARRANTY_TERMS } from "@/data/policies";
 
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   alternates: { canonical: "/support/warranty" },
   title:       "Warranty",
@@ -27,6 +29,7 @@ const EXCLUSIONS = [
 export default function WarrantyPage() {
   return (
     <main id="main-content" style={{ background: "#f5f5f7", minHeight: "100vh" }}>
+      <JsonLd data={breadcrumbSchema([{ name: "Support", path: "/support" }, { name: "Warranty", path: "/support/warranty" }])} />
 
       {/* Hero */}
       <section style={{ background: "#1d1d1f" }}>

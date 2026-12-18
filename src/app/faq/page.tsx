@@ -2,6 +2,8 @@ import type { Metadata } from "next";
 import { CORE_FAQS } from "@/data/core-faqs";
 import FaqClient from "./FaqClient";
 
+import JsonLd from "@/components/JsonLd";
+import { breadcrumbSchema } from "@/lib/schema";
 export const metadata: Metadata = {
   alternates: { canonical: "/faq" },
   title:       "FAQs",
@@ -32,6 +34,7 @@ const JSON_LD = {
 export default function FaqPage() {
   return (
     <main id="main-content" style={{ background: "#fff", minHeight: "100vh" }}>
+      <JsonLd data={breadcrumbSchema([{ name: "FAQs", path: "/faq" }])} />
       <script
         type="application/ld+json"
         dangerouslySetInnerHTML={{ __html: JSON.stringify(JSON_LD) }}
