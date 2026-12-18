@@ -5,7 +5,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { Phone, FileText, X } from "lucide-react";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
-import { SIZES, MODELS, PHONE, PHONE_DISPLAY, WA_BASE, tvName, entryKey, type TvModel } from "@/data/led-tvs";
+import { SIZES, MODELS, PHONE, PHONE_DISPLAY, WA_BASE, tvName, tvImageAlt, entryKey, type TvModel } from "@/data/led-tvs";
 
 export type { TvModel };
 export { SIZES, MODELS, PHONE, PHONE_DISPLAY, WA_BASE, tvName };
@@ -36,7 +36,7 @@ function TvCardIllustration({ model }: { model: TvModel }) {
     <div style={{ width: "100%", maxWidth: 360 }}>
       <Image
         src={model.images.front}
-        alt={`${model.platform} TV`}
+        alt={tvImageAlt(model)}
         width={400}
         height={283}
         style={{ width: "100%", height: "auto" }}

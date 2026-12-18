@@ -57,7 +57,7 @@ export default function AirCoolersGrid() {
                   }}>
                     <Image
                       src={TYPE_IMAGES[type]}
-                      alt={label}
+                      alt={`Elegant Galaxy ${label.toLowerCase()}`}
                       width={476}
                       height={761}
                       style={{ width: "100%", maxWidth: 220, height: "auto" }}

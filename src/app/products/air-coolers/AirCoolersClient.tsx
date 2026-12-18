@@ -157,7 +157,7 @@ export function CoolerIllustration({
       <div style={{ width: "100%", maxWidth: size }}>
         <Image
           src={src}
-          alt={`${model.name} Air Cooler`}
+          alt={`Elegant Galaxy ${model.name} ${model.type} air cooler, ${angle} view`}
           width={476}
           height={761}
           style={{ width: "100%", height: "auto" }}
@@ -648,7 +648,7 @@ export default function AirCoolersClient() {
               <div style={{ width: "100%", maxWidth: 260 }}>
                 <Image
                   src={previewSrc}
-                  alt={galleryLabel}
+                  alt={`Elegant Galaxy ${galleryLabel.toLowerCase()}, photo ${previewIndex + 1} of ${galleryImages.length}`}
                   width={476}
                   height={761}
                   style={{ width: "100%", height: "auto" }}

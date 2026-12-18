@@ -43,6 +43,7 @@ const JSON_LD = {
 const CATEGORIES = [
   {
     label:  "LED TVs",
+    alt:         "Elegant Galaxy Android LED TV showing a colourful home screen",
     href:   "/products/led-tvs",
     image:  "/images/tvs/android-front-homepage.png",
     width:  810,
@@ -50,6 +51,7 @@ const CATEGORIES = [
   },
   {
     label:  "Washing Machines",
+    alt:         "Elegant Galaxy semi-automatic washing machine with a patterned lid",
     href:   "/products/washing-machines",
     image:  "/washing-machines/washer-homepage.png",
     width:  882,
@@ -57,6 +59,7 @@ const CATEGORIES = [
   },
   {
     label:  "Air Coolers",
+    alt:         "Elegant Galaxy domestic air cooler, front view",
     href:   "/products/air-coolers",
     image:  "/images/air-coolers/4.svg",
     width:  476,
@@ -64,6 +67,7 @@ const CATEGORIES = [
   },
   {
     label:  "Infrared Cooktops",
+    alt:         "Elegant Galaxy black glass infrared cooktop with gold touch controls",
     href:   "/products/infrared-cooktops",
     image:  "/cooktops/cooktop-homepage.png",
     width:  900,
@@ -141,7 +145,7 @@ export default function Home() {
               >
                 <Image
                   src={cat.image}
-                  alt={cat.label}
+                  alt={cat.alt}
                   width={cat.width}
                   height={cat.height}
                   style={{ height: "100%", width: "auto", maxWidth: "100%", objectFit: "contain" }}

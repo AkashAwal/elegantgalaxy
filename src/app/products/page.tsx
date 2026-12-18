@@ -17,6 +17,7 @@ export const metadata: Metadata = {
 const CATEGORIES = [
   {
     label:       "LED TVs",
+    alt:         "Elegant Galaxy Android LED TV showing a colourful home screen",
     description: "Android TV, webOS, Google TV, and more - from 24\" to 100\".",
     href:        "/products/led-tvs",
     image:       "/images/tvs/android-front-homepage.png",
@@ -26,6 +27,7 @@ const CATEGORIES = [
   },
   {
     label:       "Washing Machines",
+    alt:         "Elegant Galaxy semi-automatic washing machine with a patterned lid",
     description: "Semi-automatic washers from 7kg to 12kg.",
     href:        "/products/washing-machines",
     image:       "/washing-machines/washer-homepage.png",
@@ -35,6 +37,7 @@ const CATEGORIES = [
   },
   {
     label:       "Air Coolers",
+    alt:         "Elegant Galaxy domestic air cooler, front view",
     description: "Commercial and domestic coolers, 90L to 160L.",
     href:        "/products/air-coolers",
     image:       "/images/air-coolers/ice-cool-front.png",
@@ -44,6 +47,7 @@ const CATEGORIES = [
   },
   {
     label:       "Infrared Cooktops",
+    alt:         "Elegant Galaxy black glass infrared cooktop with gold touch controls",
     description: "Fast, efficient single-burner infrared cooking.",
     href:        "/products/infrared-cooktops",
     image:       "/cooktops/cooktop-homepage.png",
@@ -98,7 +102,7 @@ export default function ProductsPage() {
                   <div style={{ width: "100%", maxWidth: 300, height: "100%", position: "relative" }}>
                     <Image
                       src={cat.image}
-                      alt={cat.label}
+                      alt={cat.alt}
                       fill
                       style={{ objectFit: "contain" }}
                       sizes="440px"

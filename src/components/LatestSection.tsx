@@ -12,6 +12,7 @@ type Product = {
   href:     string;
   imageSrc: string;
   imageBg:  string;
+  imageAlt: string;
 };
 
 const PRODUCT: Product = {
@@ -21,6 +22,7 @@ const PRODUCT: Product = {
   href:     "/products/led-tvs/smart-board",
   imageSrc: "/images/tvs/smart-board-5.webp",
   imageBg:  "#fff",
+  imageAlt: "Elegant Galaxy 65-inch interactive smart board showing a hand touching photo thumbnails on its 4K touchscreen",
 };
 
 // ── Component ──────────────────────────────────────────────────────────────────
@@ -115,7 +117,7 @@ export default function LatestSection() {
               }}>
               <Image
                 src={p.imageSrc}
-                alt={p.label}
+                alt={p.imageAlt}
                 fill
                 sizes="(max-width: 1024px) 100vw, 55vw"
                 style={{ objectFit: "contain" }}

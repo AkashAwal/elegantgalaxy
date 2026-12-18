@@ -97,7 +97,7 @@ export default function LedTvsRemotesPage() {
               }}>
                 <Image
                   src={r.image}
-                  alt={r.name}
+                  alt={`${r.name}: black Elegant Galaxy TV remote with number pad, navigation ring, volume and channel keys, and streaming app shortcuts`}
                   width={72}
                   height={176}
                   style={{ height: "88%", width: "auto", objectFit: "contain" }}

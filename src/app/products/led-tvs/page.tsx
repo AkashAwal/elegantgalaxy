@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import Image from "next/image";
-import { MODELS } from "@/data/led-tvs";
+import { MODELS, tvImageAlt } from "@/data/led-tvs";
 import { TvIcon } from "./LedTvsClient";
 import RemotesSection from "@/components/RemotesSection";
 
@@ -60,7 +60,7 @@ export default function LedTvsPage() {
                   {model.images ? (
                     <Image
                       src={model.images.front}
-                      alt={`${model.platform} TV`}
+                      alt={tvImageAlt(model)}
                       width={400}
                       height={283}
                       style={{ width: "100%", maxWidth: 320, height: "auto" }}

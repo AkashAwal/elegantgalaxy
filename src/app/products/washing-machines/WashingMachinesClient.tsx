@@ -180,7 +180,7 @@ export default function WashingMachinesClient() {
               <div style={{ width: "100%", maxWidth: 320 }}>
                 <Image
                   src={previewImage}
-                  alt={name}
+                  alt={`${washerName(previewDesignCap)}, ${previewAngle === "front" ? "front view" : "angled view"}`}
                   width={700}
                   height={700}
                   style={{ width: "100%", height: "auto" }}

@@ -10,6 +10,8 @@ export interface TvModel {
   images?: { front: string };
   /** Full photo set for the detail-page gallery — only set for the Interactive Smart Board. */
   gallery?: string[];
+  /** Alt text for each entry in `gallery`, in the same order. */
+  galleryAlts?: string[];
   /** Per-size specs that vary by screen size — only set for the Interactive Smart Board. */
   panelSpecs?: Record<number, {
     modelNumber:      string;
@@ -99,6 +101,14 @@ export const MODELS: TvModel[] = [
       "/images/tvs/smart-board-6.webp",
       "/images/tvs/smart-board-1.webp",
     ],
+    galleryAlts: [
+      "Elegant Galaxy interactive smart board, front view of the home screen with app shortcuts",
+      "Elegant Galaxy interactive smart board on a rolling stand with a lower shelf",
+      "Smart board connectivity diagram showing side USB ports, hot keys, built-in speakers and magnetic stylus pen holder",
+      "Smart board seen at an angle while a hand touches floating photo thumbnails on the screen",
+      "Smart board seen at an angle with app icons floating around a finger touching the screen",
+      "Smart board with two people writing on engineering drawings, annotated with touch features such as multi-touch and a scratch-resistant surface",
+    ],
     panelSpecs: {
       55:  { modelNumber: "EGIP-55",  aspectRatio: "16:9, Wide SXGA", refreshRate: "60Hz",  powerConsumption: 198, dimensions: "1257.6 × 743.7 × 83.9 mm",  packDimensions: "1358 × 855 × 175 mm",  netWeight: 24, grossWeight: 30 },
       65:  { modelNumber: "EGIP-65",  aspectRatio: "16:9, Wide SXGA", refreshRate: "60Hz",  powerConsumption: 248, dimensions: "1485 × 887.6 × 91.6 mm",    packDimensions: "1600 × 1008 × 195 mm", netWeight: 36, grossWeight: 45 },
@@ -165,6 +175,11 @@ export const tvName   = (model: TvModel, size: number) =>
   model.id === "smart-board"
     ? `EG ${size}" Interactive Smart Teaching Board`
     : `EG ${model.type} ${size}" Smart LED`;
+/** Alt text for a model's front product photo. */
+export const tvImageAlt = (model: TvModel) =>
+  model.id === "smart-board"
+    ? "Elegant Galaxy interactive smart board, front view"
+    : `Elegant Galaxy ${model.platform} LED TV, front view`;
 export const entryKey = (modelId: string, size: number) => `${modelId}::${size}`;
 export const parseKey = (key: string) => {
   const [modelId, sizeStr] = key.split("::");

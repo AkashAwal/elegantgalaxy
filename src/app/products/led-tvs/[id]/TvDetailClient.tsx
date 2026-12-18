@@ -7,7 +7,7 @@ import { ChevronRight, ChevronLeft, Phone } from "lucide-react";
 import WhatsAppIcon from "@/components/WhatsAppIcon";
 import RemotesSection from "@/components/RemotesSection";
 import SearchParamSync from "@/components/SearchParamSync";
-import { MODELS, PHONE, PHONE_DISPLAY, WA_BASE, tvName, type TvModel } from "@/data/led-tvs";
+import { MODELS, PHONE, PHONE_DISPLAY, WA_BASE, tvName, tvImageAlt, type TvModel } from "@/data/led-tvs";
 import { TvIcon, EnquireModal } from "../LedTvsClient";
 
 export default function TvDetailClient({ model }: { model: TvModel }) {
@@ -84,7 +84,7 @@ export default function TvDetailClient({ model }: { model: TvModel }) {
                   <div style={{ width: "100%", maxWidth: 440 }}>
                     <Image
                       src={gallery[galleryIndex]}
-                      alt={`${model.platform} - photo ${galleryIndex + 1}`}
+                      alt={model.galleryAlts?.[galleryIndex] ?? `${tvImageAlt(model)}, photo ${galleryIndex + 1} of ${gallery.length}`}
                       width={500}
                       height={354}
                       style={{ width: "100%", height: "auto" }}
@@ -109,7 +109,7 @@ export default function TvDetailClient({ model }: { model: TvModel }) {
               ) : model.images ? (
                 <Image
                   src={model.images.front}
-                  alt={`${model.platform} TV`}
+                  alt={tvImageAlt(model)}
                   width={500}
                   height={354}
                   style={{ width: "100%", maxWidth: 440, height: "auto" }}
@@ -287,7 +287,7 @@ export default function TvDetailClient({ model }: { model: TvModel }) {
               >
                 <div style={{ background: m.images ? "#fff" : "#1d1d1f", height: 140, display: "flex", alignItems: "center", justifyContent: "center", padding: 16 }}>
                   {m.images ? (
-                    <Image src={m.images.front} alt={m.platform} width={220} height={155} style={{ width: "100%", maxWidth: 180, height: "auto" }} />
+                    <Image src={m.images.front} alt={tvImageAlt(m)} width={220} height={155} style={{ width: "100%", maxWidth: 180, height: "auto" }} />
                   ) : (
                     <TvIcon />
                   )}

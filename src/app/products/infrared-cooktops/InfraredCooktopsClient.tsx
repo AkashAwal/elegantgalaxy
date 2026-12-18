@@ -74,6 +74,12 @@ const GALLERY: Array<{ angle: "front" | "top" | "box"; src: string }> = [
   { angle: "box",   src: IMAGES.box },
 ];
 
+const GALLERY_ALTS: Record<"front" | "top" | "box", string> = {
+  front: "Elegant Galaxy infrared cooktop, front view: black ceramic glass surface with gold ring and touch control panel",
+  top:   "Elegant Galaxy infrared cooktop from above with a stainless steel grill rack over the heating zone and side handles",
+  box:   "Retail box of the Elegant Galaxy infrared cooktop showing the product, a chef and the 2200W digital technology label",
+};
+
 export default function InfraredCooktopsClient() {
   const [galleryIndex, setGalleryIndex] = useState(0);
   const [showEnquire, setShowEnquire]   = useState(false);
@@ -148,7 +154,7 @@ export default function InfraredCooktopsClient() {
               <div style={{ width: "100%", maxWidth: 320 }}>
                 <Image
                   src={GALLERY[galleryIndex].src}
-                  alt={NAME}
+                  alt={GALLERY_ALTS[GALLERY[galleryIndex].angle]}
                   width={700}
                   height={700}
                   style={{ width: "100%", height: "auto" }}
