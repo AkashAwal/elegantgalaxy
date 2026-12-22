@@ -82,7 +82,7 @@ export function organizationNode() {
       },
     ],
     sameAs: [
-      "https://www.instagram.com/elegantgalaxycustomercare",
+      "https://www.instagram.com/elegantgalaxy.in",
       "https://www.facebook.com/elegantgalaxy",
       "https://x.com/elegantgalaxyin",
     ],

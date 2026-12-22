@@ -5,6 +5,7 @@ import LatestSection from "@/components/LatestSection";
 import DifferenceSection from "@/components/DifferenceSection";
 import GoogleReviewsSection from "@/components/GoogleReviewsSection";
 import ProductShelves from "@/components/ProductShelves";
+import InstagramSection from "@/components/InstagramSection";
 import AboutSection from "@/components/AboutSection";
 import DistributorSection from "@/components/DistributorSection";
 import FAQSection from "@/components/FAQSection";
@@ -149,6 +150,9 @@ export default function Home() {
 
       {/* ── Testimonials — social proof right after browsing products ──── */}
       <GoogleReviewsSection />
+
+      {/* ── Instagram — synced nightly from the local banners folder ───── */}
+      <InstagramSection />
 
       {/* ── About ─────────────────────────────────────────────────────── */}
       <AboutSection />
