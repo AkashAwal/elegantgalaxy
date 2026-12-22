@@ -3,7 +3,6 @@ import Link from "next/link";
 import Image from "next/image";
 import LatestSection from "@/components/LatestSection";
 import DifferenceSection from "@/components/DifferenceSection";
-import GoogleReviewsSection from "@/components/GoogleReviewsSection";
 import ProductShelves from "@/components/ProductShelves";
 import InstagramSection from "@/components/InstagramSection";
 import AboutSection from "@/components/AboutSection";
@@ -147,9 +146,6 @@ export default function Home() {
 
       {/* ── Product shelves ────────────────────────────────────────────── */}
       <ProductShelves />
-
-      {/* ── Testimonials — social proof right after browsing products ──── */}
-      <GoogleReviewsSection />
 
       {/* ── Instagram — synced nightly from the local banners folder ───── */}
       <InstagramSection />
