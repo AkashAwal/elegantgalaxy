@@ -1,0 +1,46 @@
+name: Sync Instagram posts from Drive
+
+# Works with the PC off. Pulls creatives from the shared Drive folder into public/instagram,
+# commits and pushes (Vercel then redeploys). The PC's nightly Task Scheduler job feeds the same
+# manifest from Desktop\EG bannerts; scripts/sync-instagram.mjs dedupes by file hash + name, so a
+# post that arrives via both routes is only added once. See the header of that script.
+#
+# One-time setup (repo → Settings → Secrets and variables → Actions):
+#   secret   GOOGLE_API_KEY    Google Cloud key with the Drive API enabled (no OAuth needed)
+#   the Drive folder must be shared as "Anyone with the link can view"
+# Until the secret exists the job logs "not set; nothing to do" and succeeds.
+on:
+  schedule:
+    - cron: "0 19 * * *" # 00:30 IST — 30 min after the PC job, so the PC normally goes first
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: instagram-sync
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    env:
+      GOOGLE_API_KEY: ${{ secrets.GOOGLE_API_KEY }}
+      DRIVE_FOLDER_ID: 1WToST4fRSmOGXULiFbHcR99m2W4TLuaM
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+
+      # sharp (image resize) comes in as an optional dependency of next.
+      - name: Install dependencies
+        run: npm ci --omit=dev
+
+      - name: Sync from Drive
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          node scripts/sync-instagram.mjs --source=drive --push
