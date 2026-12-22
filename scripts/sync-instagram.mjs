@@ -21,6 +21,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
+import { notifyFailure } from "./notify.mjs";
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const OUT_DIR = path.join(ROOT, "public", "instagram");
@@ -37,7 +38,12 @@ const push = args.includes("--push");
 const mode = args.includes("--source=drive") ? "drive" : "pc";
 const pcSrc = args.find((a) => !a.startsWith("--")) || process.env.EG_INSTAGRAM_SRC || DEFAULT_SRC;
 
-const log = (...m) => console.log(`[${new Date().toISOString()}] [${mode}]`, ...m);
+const logLines = [];
+const log = (...m) => {
+  const line = `[${new Date().toISOString()}] [${mode}] ${m.join(" ")}`;
+  logLines.push(line);
+  console.log(line);
+};
 const git = (...a) => execFileSync("git", a, { cwd: ROOT, encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] }).trim();
 const lastLine = (e) => String(e.stderr || e.message).trim().split("\n").pop();
 const md5 = (b) => createHash("md5").update(b).digest("hex");
@@ -171,6 +177,7 @@ async function sync(sharp) {
 }
 
 // ── Commit & push; on a push race, discard our own output and re-sync ────────
+let failure = null; // reason shown in the failure email
 const BRANCH = "main";
 const pull = () => git("pull", "--rebase", "--autostash", "origin", BRANCH);
 
@@ -200,7 +207,8 @@ async function main(sharp) {
       pull();
     }
   }
-  log("Gave up after 3 rounds; will retry on the next run.");
+  failure = "Could not push after 3 attempts (a conflicting change kept landing on the remote).";
+  log(failure);
   return 1;
 }
 
@@ -221,6 +229,8 @@ try { sharp = (await import("sharp")).default; sharp.cache(false); /* Windows: d
 try {
   process.exitCode = await main(sharp);
 } catch (e) {
+  failure = e.message;
   log("FAILED:", e.message);
   process.exitCode = 1;
 }
+if (process.exitCode) await notifyFailure(mode, failure ?? "The sync did not complete (see log below).", logLines, log);
